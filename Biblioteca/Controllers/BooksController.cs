@@ -88,8 +88,8 @@ namespace Biblioteca.Controllers
         // GET: Books/Create
         public IActionResult Create()
         {
-            ViewData["AuthorID"] = new SelectList(_context.Author, "ID", "ID");
-            ViewData["GenreID"] = new SelectList(_context.Genre, "ID", "ID");
+            ViewData["AuthorID"] = new SelectList(_context.Author.OrderBy(a => a.LastName), "ID", "FullName");
+            ViewData["GenreID"]  = new SelectList(_context.Genre.OrderBy(g => g.Name), "ID", "Name");
             return View();
         }
 
@@ -106,8 +106,8 @@ namespace Biblioteca.Controllers
                 await _context.SaveChangesAsync();
                 return RedirectToAction(nameof(Index));
             }
-            ViewData["AuthorID"] = new SelectList(_context.Author, "ID", "ID", book.AuthorID);
-            ViewData["GenreID"] = new SelectList(_context.Genre, "ID", "ID", book.GenreID);
+            ViewData["AuthorID"] = new SelectList(_context.Author.OrderBy(a => a.LastName), "ID", "FullName", book.AuthorID);
+            ViewData["GenreID"]  = new SelectList(_context.Genre.OrderBy(g => g.Name), "ID", "Name", book.GenreID);
             return View(book);
         }
 
@@ -166,8 +166,8 @@ namespace Biblioteca.Controllers
 
         private void PopulateEditLists(BookEditViewModel vm)
         {
-            ViewData["AuthorID"] = new SelectList(_context.Author, "ID", "ID", vm.AuthorID);
-            ViewData["GenreID"] = new SelectList(_context.Genre, "ID", "ID", vm.GenreID);
+            ViewData["AuthorID"] = new SelectList(_context.Author.OrderBy(a => a.LastName), "ID", "FullName", vm.AuthorID);
+            ViewData["GenreID"]  = new SelectList(_context.Genre.OrderBy(g => g.Name), "ID", "Name", vm.GenreID);
         }
 
         // GET: Books/Delete/5
