@@ -20,6 +20,12 @@ app.UseAuthorization();
 
 app.MapStaticAssets();
 
+// Ruta convențională "start": /start -> Home/Index (definită înaintea rutei default)
+app.MapControllerRoute(
+    name: "start",
+    pattern: "start",
+    defaults: new { controller = "Home", action = "Index" });
+
 app.MapControllerRoute(
     name: "default",
     pattern: "{controller=Home}/{action=Index}/{id?}")
