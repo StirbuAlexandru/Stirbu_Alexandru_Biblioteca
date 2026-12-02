@@ -8,6 +8,7 @@ using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 using Biblioteca.Data;
 using Biblioteca.Models;
+using Biblioteca.ViewModels;
 
 namespace Biblioteca.Controllers
 {
@@ -113,56 +114,60 @@ namespace Biblioteca.Controllers
         // GET: Books/Edit/5
         public async Task<IActionResult> Edit(int? id)
         {
-            if (id == null)
-            {
-                return NotFound();
-            }
+            if (id == null) return NotFound();
 
             var book = await _context.Book.FindAsync(id);
-            if (book == null)
+            if (book == null) return NotFound();
+
+            var vm = new BookEditViewModel
             {
-                return NotFound();
-            }
-            ViewData["AuthorID"] = new SelectList(_context.Author, "ID", "ID", book.AuthorID);
-            ViewData["GenreID"] = new SelectList(_context.Genre, "ID", "ID", book.GenreID);
-            return View(book);
+                ID = book.ID,
+                Title = book.Title,
+                Year = book.Year,
+                Price = book.Price,
+                Description = book.Description,
+                AuthorID = book.AuthorID,
+                GenreID = book.GenreID
+            };
+            PopulateEditLists(vm);
+            return View(vm);
         }
 
         // POST: Books/Edit/5
-        // To protect from overposting attacks, enable the specific properties you want to bind to.
-        // For more details, see http://go.microsoft.com/fwlink/?LinkId=317598.
-        [HttpPost]
-        [ValidateAntiForgeryToken]
-        public async Task<IActionResult> Edit(int id, [Bind("ID,Title,Year,Price,Description,AuthorID,GenreID")] Book book)
+        // Protecție la overposting (Lab Î2 · M2). Au fost testate pe rând:
+        //   Apărarea 1 · TryUpdateModelAsync(bookToUpdate, "", b => b.Title, b => b.Price, b => b.AuthorID, b => b.GenreID)
+        //                -> IsFeatured blocat, Description păstrată, UPDATE doar pe coloanele modificate
+        //   Apărarea 3 · [Bind("ID,Title,Price,AuthorID,GenreID")] Book book + _context.Update(book)
+        //                -> IsFeatured blocat, DAR Description = NULL și Year = 0 (pierdere de date)
+        //   Apărarea 2 · ViewModel (varianta păstrată, mai jos)
+        [HttpPost, ValidateAntiForgeryToken]
+        public async Task<IActionResult> Edit(int id, BookEditViewModel vm)
         {
-            if (id != book.ID)
+            if (id != vm.ID) return NotFound();
+            if (!ModelState.IsValid)
             {
-                return NotFound();
+                PopulateEditLists(vm);
+                return View(vm);      // view-ul Edit: @model BookEditViewModel
             }
 
-            if (ModelState.IsValid)
-            {
-                try
-                {
-                    _context.Update(book);
-                    await _context.SaveChangesAsync();
-                }
-                catch (DbUpdateConcurrencyException)
-                {
-                    if (!BookExists(book.ID))
-                    {
-                        return NotFound();
-                    }
-                    else
-                    {
-                        throw;
-                    }
-                }
-                return RedirectToAction(nameof(Index));
-            }
-            ViewData["AuthorID"] = new SelectList(_context.Author, "ID", "ID", book.AuthorID);
-            ViewData["GenreID"] = new SelectList(_context.Genre, "ID", "ID", book.GenreID);
-            return View(book);
+            var book = await _context.Book.FindAsync(id);
+            if (book is null) return NotFound();
+
+            // maparea: copiem explicit doar câmpurile permise
+            book.Title = vm.Title;
+            book.Year = vm.Year;
+            book.Price = vm.Price;
+            book.Description = vm.Description;
+            book.AuthorID = vm.AuthorID;
+            book.GenreID = vm.GenreID;
+            await _context.SaveChangesAsync();
+            return RedirectToAction(nameof(Index));
+        }
+
+        private void PopulateEditLists(BookEditViewModel vm)
+        {
+            ViewData["AuthorID"] = new SelectList(_context.Author, "ID", "ID", vm.AuthorID);
+            ViewData["GenreID"] = new SelectList(_context.Genre, "ID", "ID", vm.GenreID);
         }
 
         // GET: Books/Delete/5
