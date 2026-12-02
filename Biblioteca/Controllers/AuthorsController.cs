@@ -7,6 +7,7 @@ using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 using Biblioteca.Data;
 using Biblioteca.Models;
+using Biblioteca.ViewModels;
 
 namespace Biblioteca.Controllers
 {
@@ -33,8 +34,27 @@ namespace Biblioteca.Controllers
                 return NotFound();
             }
 
+            // O singură interogare: cărțile autorului (proiecție), totalul comenzilor
+            // și indicatorul [V4] B2 (anul primei / ultimei cărți) sunt calculate în SQL.
             var author = await _context.Author
-                .FirstOrDefaultAsync(m => m.ID == id);
+                .Where(a => a.ID == id)
+                .Select(a => new AuthorDetailsViewModel
+                {
+                    ID = a.ID,
+                    FirstName = a.FirstName,
+                    LastName = a.LastName,
+                    Books = a.Books
+                        .OrderBy(b => b.Year)
+                        .Select(b => new AuthorBookRow(b.ID, b.Title,
+                            b.Genre != null ? b.Genre.Name : "",
+                            b.Price, b.Orders.Count()))
+                        .ToList(),
+                    TotalOrders = a.Books.SelectMany(b => b.Orders).Count(),
+                    FirstBookYear = a.Books.Min(b => (int?)b.Year),
+                    LastBookYear = a.Books.Max(b => (int?)b.Year)
+                })
+                .AsNoTracking()
+                .FirstOrDefaultAsync();
             if (author == null)
             {
                 return NotFound();

@@ -1,36 +1,54 @@
-@model Biblioteca.Models.Author
+@model Biblioteca.ViewModels.AuthorDetailsViewModel
 
 @{
-    ViewData["Title"] = "Details";
+    ViewData["Title"] = Model.FullName;
 }
 
-<h1>Details</h1>
+<h1>@Model.FullName</h1>
 
 <div>
-    <h4>Author</h4>
     <hr />
     <dl class="row">
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.FirstName)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.FirstName)
-        </dd>
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.LastName)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.LastName)
-        </dd>
-        <dt class = "col-sm-2">
-            @Html.DisplayNameFor(model => model.FullName)
-        </dt>
-        <dd class = "col-sm-10">
-            @Html.DisplayFor(model => model.FullName)
+        <dt class="col-sm-3">Prenume</dt>
+        <dd class="col-sm-9">@Model.FirstName</dd>
+        <dt class="col-sm-3">Nume</dt>
+        <dd class="col-sm-9">@Model.LastName</dd>
+        <dt class="col-sm-3">Nume complet</dt>
+        <dd class="col-sm-9">@Model.FullName</dd>
+        <dt class="col-sm-3">Total comenzi</dt>
+        <dd class="col-sm-9">@Model.TotalOrders</dd>
+        <dt class="col-sm-3">Prima / ultima carte</dt>
+        <dd class="col-sm-9">
+            @if (Model.FirstBookYear is null)
+            {
+                <span>-</span>
+            }
+            else
+            {
+                <span>@Model.FirstBookYear – @Model.LastBookYear</span>
+            }
         </dd>
     </dl>
+
+    <h4>Cărțile autorului</h4>
+    <table class="table table-sm">
+        <thead>
+            <tr><th>Titlu</th><th>Gen</th><th>Preț</th><th>Comenzi</th></tr>
+        </thead>
+        <tbody>
+        @foreach (var b in Model.Books)
+        {
+            <tr>
+                <td><a asp-controller="Books" asp-action="Details" asp-route-id="@b.ID">@b.Title</a></td>
+                <td>@b.Genre</td>
+                <td>@b.Price.ToString("0.00")</td>
+                <td>@b.Orders</td>
+            </tr>
+        }
+        </tbody>
+    </table>
 </div>
 <div>
-    <a asp-action="Edit" asp-route-id="@Model?.ID">Edit</a> |
+    <a asp-action="Edit" asp-route-id="@Model.ID">Edit</a> |
     <a asp-action="Index">Back to List</a>
 </div>
