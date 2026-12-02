@@ -27,7 +27,8 @@ namespace Biblioteca.Controllers
         // La Lab Î2 · M1 au fost comparate patru implementări pentru lista de cărți
         // (A fără Include, B Include, C Load în buclă = N+1, D proiecție); s-a păstrat proiecția.
         public async Task<IActionResult> Index(string? sortOrder, string? currentFilter,
-                                               string? searchString, int? pageNumber)
+                                               string? searchString, int? yearFrom, int? yearTo,
+                                               int? pageNumber)
         {
             var sw = Stopwatch.StartNew();
             ViewData["CurrentSort"] = sortOrder;
@@ -37,11 +38,17 @@ namespace Biblioteca.Controllers
             if (searchString != null) pageNumber = 1;
             else searchString = currentFilter;
             ViewData["CurrentFilter"] = searchString;
+            ViewData["YearFrom"] = yearFrom;   // [V3] A2: filtru an de la – până la
+            ViewData["YearTo"] = yearTo;
 
             var books = _context.Book.AsQueryable();
 
             if (!string.IsNullOrEmpty(searchString))
                 books = books.Where(b => b.Title.Contains(searchString));
+            if (yearFrom != null)
+                books = books.Where(b => b.Year >= yearFrom);
+            if (yearTo != null)
+                books = books.Where(b => b.Year <= yearTo);
 
             books = sortOrder switch
             {
