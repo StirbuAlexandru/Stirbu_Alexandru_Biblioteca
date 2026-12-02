@@ -26,11 +26,15 @@ namespace Biblioteca.Controllers
         // GET: Books
         // La Lab Î2 · M1 au fost comparate patru implementări pentru lista de cărți
         // (A fără Include, B Include, C Load în buclă = N+1, D proiecție); s-a păstrat proiecția.
-        public async Task<IActionResult> Index(string? sortOrder, string? searchString)
+        public async Task<IActionResult> Index(string? sortOrder, string? currentFilter,
+                                               string? searchString, int? pageNumber)
         {
             var sw = Stopwatch.StartNew();
+            ViewData["CurrentSort"] = sortOrder;
             ViewData["TitleSortParm"] = sortOrder == "title" ? "title_desc" : "title";
             ViewData["PriceSortParm"] = sortOrder == "price" ? "price_desc" : "price";
+            if (searchString != null) pageNumber = 1;
+            else searchString = currentFilter;
             ViewData["CurrentFilter"] = searchString;
 
             var books = _context.Book.AsQueryable();
@@ -47,15 +51,16 @@ namespace Biblioteca.Controllers
                 _            => books.OrderByDescending(b => b.Orders.Count()).ThenBy(b => b.Title)   // [V2] B2: nr. de comenzi, descrescător
             };
 
-            var rows = await books
+            var rows = books
                 .Select(b => new BookListItem(b.ID, b.Title,
                     b.Author != null ? b.Author.FirstName + " " + b.Author.LastName : "",
                     b.Genre != null ? b.Genre.Name : "",
-                    b.Price, b.Orders.Count))
-                .ToListAsync();
+                    b.Price, b.Orders.Count));
 
+            const int pageSize = 7;   // [V1] A2: 7 cărți pe pagină
+            var page = await PaginatedList<BookListItem>.CreateAsync(rows, pageNumber ?? 1, pageSize);
             _logger.LogInformation("Index: {Ms} ms", sw.ElapsedMilliseconds);
-            return View(rows);
+            return View(page);
         }
 
         // GET: Books/Details/5
