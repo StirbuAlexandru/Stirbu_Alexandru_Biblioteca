@@ -81,3 +81,11 @@ POST {{host}}/api/v2/books/37/pitch
 ### 16. Întrebare liberă, fără acces la datele Bibliotecii
 GET {{host}}/api/v2/ask?q=Ce cărți de Liviu Rebreanu aveți în bibliotecă și sunt disponibile?
 
+### ---------- Î5 · Misiunea 3 · recomandări prin API ----------
+
+GET {{host}}/api/v2/readers/5/recommendations
+###
+GET {{host}}/api/v2/readers/5/recommendations?top=3
+###
+GET {{host}}/api/v2/readers/999/recommendations
+

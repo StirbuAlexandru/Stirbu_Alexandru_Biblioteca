@@ -9,6 +9,7 @@ using Microsoft.EntityFrameworkCore;
 using Biblioteca.Data;
 using Biblioteca.Models;
 using Biblioteca.ViewModels;
+using Microsoft.Extensions.ML;
 
 namespace Biblioteca.Controllers
 {
@@ -214,6 +215,19 @@ namespace Biblioteca.Controllers
 
             await _context.SaveChangesAsync();
             return RedirectToAction(nameof(Index));
+        }
+
+        // Î5 · M4: sugerează genul unei cărți noi din descriere (modelul GenreClassifier din Î4)
+        public record SuggestGenreRequest(string Description);
+
+        [HttpPost]
+        public IActionResult SuggestGenre([FromBody] SuggestGenreRequest req,
+            [FromServices] PredictionEnginePool<BookText, GenrePrediction> pool)
+        {
+            if (string.IsNullOrWhiteSpace(req.Description))
+                return BadRequest("Descrierea este goală.");
+            var p = pool.Predict("GenreClassifier", new BookText { Description = req.Description });
+            return Json(new { genre = p.Genre, confidence = p.Score.Max() });
         }
 
         private bool BookExists(int id)
