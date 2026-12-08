@@ -40,11 +40,18 @@ builder.Services.AddScoped<RecommenderTrainer>();
 builder.Services.AddGrpc();
 builder.Services.AddScoped<RecommendationService>();
 
+// Î7 · M1: Biblioteca devine server MCP (tool-urile din Mcp/LibraryTools.cs)
+builder.Services.AddMcpServer()
+    .WithHttpTransport()
+    .WithToolsFromAssembly();
+
 var app = builder.Build();
 
 app.MapLibraryApi();   // Î3 · Minimal API: /api/v2/books
 
-app.MapGrpcService<RecommenderGrpcService>();   // Î6 · gRPC: serviciul Recommender din Protos/recommender.proto
+app.MapGrpcService<RecommenderGrpcService>();
+
+app.MapMcp("/mcp");   // Î7 · M1: endpoint-ul MCP   // Î6 · gRPC: serviciul Recommender din Protos/recommender.proto
 
 // Î3 · Misiunea 3: două endpoint-uri care folosesc LLM-ul local
 app.MapPost("/api/v2/books/{id:int}/pitch", async (int id, LibraryContext db, IChatClient ai) =>
