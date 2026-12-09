@@ -8,6 +8,7 @@ using Scalar.AspNetCore;
 using Microsoft.Extensions.AI;
 using OllamaSharp;
 using Biblioteca.Services;
+using Biblioteca.Rag;
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddDbContext<LibraryContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("LibraryContext") ?? throw new InvalidOperationException("Connection string 'LibraryContext' not found.")));
@@ -44,6 +45,11 @@ builder.Services.AddScoped<RecommendationService>();
 builder.Services.AddMcpServer()
     .WithHttpTransport()
     .WithToolsFromAssembly();
+
+// Î8 · M2: modelul de embeddings (Misiunea 3 · Partea C: "nomic-embed-text") și indexul RAG
+builder.Services.AddSingleton<IEmbeddingGenerator<string, Embedding<float>>>(
+    new OllamaApiClient(new Uri("http://localhost:11434"), "embeddinggemma"));
+builder.Services.AddSingleton<DocumentIndex>();
 
 var app = builder.Build();
 
@@ -124,5 +130,13 @@ app.MapControllerRoute(
     pattern: "{controller=Home}/{action=Index}/{id?}")
     .WithStaticAssets();
 
+
+// Î8 · M2: construim indexul RAG o singură dată, la pornire (regulamentul + descrierile cărților)
+using (var scope = app.Services.CreateScope())
+{
+    var db = scope.ServiceProvider.GetRequiredService<LibraryContext>();
+    var index = app.Services.GetRequiredService<DocumentIndex>();
+    await index.BuildAsync(db, Path.Combine(app.Environment.ContentRootPath, "Docs", "regulament.md"));
+}
 
 app.Run();
