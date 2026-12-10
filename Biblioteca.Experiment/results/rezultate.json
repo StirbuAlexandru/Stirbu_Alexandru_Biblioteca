@@ -1,0 +1,29 @@
+[
+  {
+    "Id": "C1",
+    "Description": "RAG clasic, top-3 (referin\u021Ba)",
+    "Notate": 10,
+    "Groundedness": 0.75,
+    "Ancorate": 6,
+    "Refuzuri": 4,
+    "TimpMediuMs": 6269
+  },
+  {
+    "Id": "C2",
+    "Description": "RAG clasic, top-5",
+    "Notate": 10,
+    "Groundedness": 0.9,
+    "Ancorate": 8,
+    "Refuzuri": 4,
+    "TimpMediuMs": 5427
+  },
+  {
+    "Id": "C3",
+    "Description": "RAG agentic (modelul caut\u0103 singur)",
+    "Notate": 10,
+    "Groundedness": 0.75,
+    "Ancorate": 7,
+    "Refuzuri": 5,
+    "TimpMediuMs": 8836
+  }
+]

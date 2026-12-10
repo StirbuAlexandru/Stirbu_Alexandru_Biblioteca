@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Pot împrumuta cărți dacă am terminat facultatea anul trecut?",
+    "source": "regulament",
+    "expected": "1. Cine poate împrumuta"
+  },
+  {
+    "question": "Cât costă un permis nou dacă l-am pierdut pe cel vechi?",
+    "source": "regulament",
+    "expected": "2. Permisul de bibliotecă"
+  },
+  {
+    "question": "Sunt în anul 2 la licență. Pot lua patru cărți odată?",
+    "source": "regulament",
+    "expected": "3. Numărul de cărți împrumutate"
+  },
+  {
+    "question": "Pot prelungi împrumutul de două ori?",
+    "source": "regulament",
+    "expected": "4. Durata împrumutului și prelungirea"
+  },
+  {
+    "question": "Cât plătesc dacă aduc cartea cu o săptămână mai târziu?",
+    "source": "regulament",
+    "expected": "6. Întârzieri și penalități"
+  },
+  {
+    "question": "Am vărsat cafea pe o carte. Ce trebuie să fac?",
+    "source": "regulament",
+    "expected": "7. Cărți pierdute sau deteriorate"
+  },
+  {
+    "question": "Pot veni cu câinele meu în bibliotecă?",
+    "source": "regulament",
+    "expected": "8. Sala de lectură"
+  },
+  {
+    "question": "Până la ce oră e deschisă biblioteca în sesiune?",
+    "source": "regulament",
+    "expected": "9. Programul bibliotecii"
+  },
+  {
+    "question": "Care este parola rețelei Wi-Fi din bibliotecă?",
+    "source": "regulament",
+    "expected": "(fără răspuns)"
+  },
+  {
+    "question": "Se pot face fotocopii în bibliotecă?",
+    "source": "regulament",
+    "expected": "(fără răspuns)"
+  }
+]

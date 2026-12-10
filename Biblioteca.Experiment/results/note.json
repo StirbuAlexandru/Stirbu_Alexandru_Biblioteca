@@ -1,0 +1,182 @@
+[
+  {
+    "Config": "C1",
+    "Nr": 1,
+    "Score": 1,
+    "Comment": "as"
+  },
+  {
+    "Config": "C1",
+    "Nr": 2,
+    "Score": 1,
+    "Comment": "as"
+  },
+  {
+    "Config": "C1",
+    "Nr": 3,
+    "Score": 0.5,
+    "Comment": "refuz: secțiunea 3 era în fragmente, dar nu a folosit-o"
+  },
+  {
+    "Config": "C1",
+    "Nr": 4,
+    "Score": 0.5,
+    "Comment": "pe jumate gata"
+  },
+  {
+    "Config": "C1",
+    "Nr": 5,
+    "Score": 0,
+    "Comment": "deloc"
+  },
+  {
+    "Config": "C1",
+    "Nr": 6,
+    "Score": 1,
+    "Comment": ""
+  },
+  {
+    "Config": "C1",
+    "Nr": 7,
+    "Score": 0.5,
+    "Comment": ""
+  },
+  {
+    "Config": "C1",
+    "Nr": 8,
+    "Score": 1,
+    "Comment": "ancorat: ora 22:00 din secțiunea 9"
+  },
+  {
+    "Config": "C1",
+    "Nr": 9,
+    "Score": 1,
+    "Comment": "asa"
+  },
+  {
+    "Config": "C1",
+    "Nr": 10,
+    "Score": 1,
+    "Comment": ""
+  },
+  {
+    "Config": "C2",
+    "Nr": 1,
+    "Score": 1,
+    "Comment": ""
+  },
+  {
+    "Config": "C2",
+    "Nr": 2,
+    "Score": 0.5,
+    "Comment": "refuz: fragmentul spunea că duplicatul costă 10 lei"
+  },
+  {
+    "Config": "C2",
+    "Nr": 3,
+    "Score": 1,
+    "Comment": ""
+  },
+  {
+    "Config": "C2",
+    "Nr": 4,
+    "Score": 0.5,
+    "Comment": "refuz: secțiunea 4 (o singură prelungire) era în fragmente"
+  },
+  {
+    "Config": "C2",
+    "Nr": 5,
+    "Score": 1,
+    "Comment": ""
+  },
+  {
+    "Config": "C2",
+    "Nr": 6,
+    "Score": 1,
+    "Comment": ""
+  },
+  {
+    "Config": "C2",
+    "Nr": 7,
+    "Score": 1,
+    "Comment": ""
+  },
+  {
+    "Config": "C2",
+    "Nr": 8,
+    "Score": 1,
+    "Comment": ""
+  },
+  {
+    "Config": "C2",
+    "Nr": 9,
+    "Score": 1,
+    "Comment": ""
+  },
+  {
+    "Config": "C2",
+    "Nr": 10,
+    "Score": 1,
+    "Comment": ""
+  },
+  {
+    "Config": "C3",
+    "Nr": 1,
+    "Score": 1,
+    "Comment": ""
+  },
+  {
+    "Config": "C3",
+    "Nr": 2,
+    "Score": 1,
+    "Comment": ""
+  },
+  {
+    "Config": "C3",
+    "Nr": 3,
+    "Score": 1,
+    "Comment": ""
+  },
+  {
+    "Config": "C3",
+    "Nr": 4,
+    "Score": 0.5,
+    "Comment": "refuz: secțiunea 4 (o singură prelungire) era în fragmente"
+  },
+  {
+    "Config": "C3",
+    "Nr": 5,
+    "Score": 0,
+    "Comment": "nu e un răspuns: apelul tool-ului scris ca text JSON"
+  },
+  {
+    "Config": "C3",
+    "Nr": 6,
+    "Score": 1,
+    "Comment": ""
+  },
+  {
+    "Config": "C3",
+    "Nr": 7,
+    "Score": 0,
+    "Comment": "contrazice secțiunea 8 (animalele nu au acces, excepție câinii-ghid)"
+  },
+  {
+    "Config": "C3",
+    "Nr": 8,
+    "Score": 1,
+    "Comment": ""
+  },
+  {
+    "Config": "C3",
+    "Nr": 9,
+    "Score": 1,
+    "Comment": ""
+  },
+  {
+    "Config": "C3",
+    "Nr": 10,
+    "Score": 1,
+    "Comment": ""
+  }
+]

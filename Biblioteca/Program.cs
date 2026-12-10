@@ -51,9 +51,19 @@ builder.Services.AddSingleton<IEmbeddingGenerator<string, Embedding<float>>>(
     new OllamaApiClient(new Uri("http://localhost:11434"), "embeddinggemma"));
 builder.Services.AddSingleton<DocumentIndex>();
 
+
+// Proiect · RAG clasic vs. agentic: serviciul de întrebări (folosit de /api/ask și de pagina „Întreabă”)
+builder.Services.AddScoped<AskService>();
+
 var app = builder.Build();
 
 app.MapLibraryApi();   // Î3 · Minimal API: /api/v2/books
+
+
+// Proiect · /api/ask?q=...&mode=clasic|agentic&top=3 → răspunsul, fragmentele folosite și timpul
+app.MapGet("/api/ask", async (string q, string? mode, int? top, AskService ask, CancellationToken ct) =>
+        Results.Ok(await ask.AskAsync(q, mode ?? "clasic", Math.Clamp(top ?? 3, 1, 8), ct)))
+    .WithTags("Întreabă");
 
 app.MapGrpcService<RecommenderGrpcService>();
 

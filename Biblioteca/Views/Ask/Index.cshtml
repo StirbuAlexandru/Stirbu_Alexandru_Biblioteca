@@ -1,0 +1,45 @@
+﻿@model Biblioteca.Controllers.AskPage
+@{
+    ViewData["Title"] = "Întreabă";
+}
+
+<h1>Întreabă despre regulament</h1>
+
+<form asp-action="Index" method="post" class="mb-3">
+    <textarea name="question" class="form-control mb-2" rows="2"
+              placeholder="De exemplu: Câte cărți poate împrumuta un student la master?">@Model.Question</textarea>
+
+    <div class="mb-2">
+        <input type="radio" class="btn-check" name="mode" id="clasic" value="clasic" @(Model.Mode == "clasic" ? "checked" : "") />
+        <label class="btn btn-outline-primary btn-sm" for="clasic">Clasic (top-@Model.Top) · recomandat</label>
+
+        <input type="radio" class="btn-check" name="mode" id="agentic" value="agentic" @(Model.Mode == "agentic" ? "checked" : "") />
+        <label class="btn btn-outline-primary btn-sm" for="agentic">Agentic</label>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Întreabă</button>
+</form>
+
+@if (Model.Result is { } r)
+{
+    <div class="alert alert-info">
+        <strong>Răspuns (@r.Mode, @r.Ms ms):</strong> @r.Answer
+    </div>
+
+    @if (r.ToolCalls.Count > 0)
+    {
+        <p class="text-muted"><small>Căutări făcute de agent: @string.Join(" · ", r.ToolCalls)</small></p>
+    }
+
+    <h5>Fragmentele din regulament pe care s-a sprijinit răspunsul</h5>
+    @if (r.Sources.Count == 0)
+    {
+        <p class="text-muted">Niciun fragment (răspunsul nu se sprijină pe regulament).</p>
+    }
+    <ul>
+        @foreach (var s in r.Sources)
+        {
+            <li><strong>@s.Title</strong> <small class="text-muted">(scor @s.Score.ToString("0.000"))</small><br />@s.Text</li>
+        }
+    </ul>
+}

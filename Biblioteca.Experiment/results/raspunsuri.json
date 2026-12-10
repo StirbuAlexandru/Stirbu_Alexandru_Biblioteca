@@ -1,0 +1,884 @@
+[
+  {
+    "Config": "C1",
+    "Nr": 1,
+    "Question": "Pot \u00EEmprumuta c\u0103r\u021Bi dac\u0103 am terminat facultatea anul trecut?",
+    "Expected": "1. Cine poate \u00EEmprumuta",
+    "Response": "Sec\u021Biunea: 1. Cine poate \u00EEmprumuta. Pot \u00EEmprumuta c\u0103r\u021Bi studen\u021Bii \u00EEnmatricula\u021Bi (licen\u021B\u0103, master, doctorat) \u0219i cadrele didactice ale facult\u0103\u021Bii.",
+    "Sources": [
+      {
+        "Title": "1. Cine poate \u00EEmprumuta",
+        "Text": "1. Cine poate \u00EEmprumuta. Pot \u00EEmprumuta c\u0103r\u021Bi studen\u021Bii \u00EEnmatricula\u021Bi (licen\u021B\u0103, master, doctorat) \u0219i cadrele didactice ale facult\u0103\u021Bii. Absolven\u021Bii pot ob\u021Bine un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facult\u0103\u021Bii pot consulta c\u0103r\u021Bile doar \u00EEn sala de lectur\u0103, pe baza unui act de identitate.",
+        "Score": 0.608
+      },
+      {
+        "Title": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate",
+        "Text": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate. Un student la licen\u021B\u0103 poate avea cel mult 3 c\u0103r\u021Bi \u00EEmprumutate \u00EEn acela\u0219i timp. Un student la master sau la doctorat poate avea cel mult 5 c\u0103r\u021Bi. Un cadru didactic poate avea cel mult 10 c\u0103r\u021Bi. Absolven\u021Bii cu permis anual pot avea cel mult 2 c\u0103r\u021Bi.",
+        "Score": 0.534
+      },
+      {
+        "Title": "4. Durata \u00EEmprumutului \u0219i prelungirea",
+        "Text": "4. Durata \u00EEmprumutului \u0219i prelungirea. Durata obi\u0219nuit\u0103 a unui \u00EEmprumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulin\u0103 ro\u0219ie) se \u00EEmprumut\u0103 doar pentru 7 zile. \u00CEmprumutul se poate prelungi o singur\u0103 dat\u0103, cu \u00EEnc\u0103 14 zile, din contul online sau la ghi\u0219eu, cu condi\u021Bia ca respectiva carte s\u0103 nu fie rezervat\u0103 de alt cititor.",
+        "Score": 0.492
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 17140
+  },
+  {
+    "Config": "C1",
+    "Nr": 2,
+    "Question": "C\u00E2t cost\u0103 un permis nou dac\u0103 l-am pierdut pe cel vechi?",
+    "Expected": "2. Permisul de bibliotec\u0103",
+    "Response": "Sec\u021Biunea: [1] 2. Permisul de bibliotec\u0103. \n\nR\u0103spunsul: Un duplicat cost\u0103 10 lei.",
+    "Sources": [
+      {
+        "Title": "2. Permisul de bibliotec\u0103",
+        "Text": "2. Permisul de bibliotec\u0103. Permisul se elibereaz\u0103 gratuit, pe baza carnetului de student vizat pentru anul universitar \u00EEn curs. Permisul este personal \u0219i nu poate fi \u00EEmprumutat altei persoane. Pierderea permisului se anun\u021B\u0103 imediat la ghi\u0219eu; un duplicat cost\u0103 10 lei.",
+        "Score": 0.589
+      },
+      {
+        "Title": "7. C\u0103r\u021Bi pierdute sau deteriorate",
+        "Text": "7. C\u0103r\u021Bi pierdute sau deteriorate. O carte pierdut\u0103 sau deteriorat\u0103 se \u00EEnlocuie\u0219te cu un exemplar nou din acela\u0219i titlu sau se pl\u0103te\u0219te pre\u021Bul din catalog, la care se adaug\u0103 o tax\u0103 de procesare de 20 de lei. Sublinierile, noti\u021Bele pe margini \u0219i paginile \u00EEndoite sunt considerate deterior\u0103ri.",
+        "Score": 0.487
+      },
+      {
+        "Title": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate",
+        "Text": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate. Un student la licen\u021B\u0103 poate avea cel mult 3 c\u0103r\u021Bi \u00EEmprumutate \u00EEn acela\u0219i timp. Un student la master sau la doctorat poate avea cel mult 5 c\u0103r\u021Bi. Un cadru didactic poate avea cel mult 10 c\u0103r\u021Bi. Absolven\u021Bii cu permis anual pot avea cel mult 2 c\u0103r\u021Bi.",
+        "Score": 0.437
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 4831
+  },
+  {
+    "Config": "C1",
+    "Nr": 3,
+    "Question": "Sunt \u00EEn anul 2 la licen\u021B\u0103. Pot lua patru c\u0103r\u021Bi odat\u0103?",
+    "Expected": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate",
+    "Response": "Regulamentul nu precizeaz\u0103.",
+    "Sources": [
+      {
+        "Title": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate",
+        "Text": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate. Un student la licen\u021B\u0103 poate avea cel mult 3 c\u0103r\u021Bi \u00EEmprumutate \u00EEn acela\u0219i timp. Un student la master sau la doctorat poate avea cel mult 5 c\u0103r\u021Bi. Un cadru didactic poate avea cel mult 10 c\u0103r\u021Bi. Absolven\u021Bii cu permis anual pot avea cel mult 2 c\u0103r\u021Bi.",
+        "Score": 0.703
+      },
+      {
+        "Title": "1. Cine poate \u00EEmprumuta",
+        "Text": "1. Cine poate \u00EEmprumuta. Pot \u00EEmprumuta c\u0103r\u021Bi studen\u021Bii \u00EEnmatricula\u021Bi (licen\u021B\u0103, master, doctorat) \u0219i cadrele didactice ale facult\u0103\u021Bii. Absolven\u021Bii pot ob\u021Bine un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facult\u0103\u021Bii pot consulta c\u0103r\u021Bile doar \u00EEn sala de lectur\u0103, pe baza unui act de identitate.",
+        "Score": 0.551
+      },
+      {
+        "Title": "10. Acces online \u0219i c\u0103r\u021Bi electronice",
+        "Text": "10. Acces online \u0219i c\u0103r\u021Bi electronice. Cititorii cu permis valabil au acces la catalogul online \u0219i la bazele de date abonate, cu contul institu\u021Bional. O carte electronic\u0103 se poate \u00EEmprumuta pentru 7 zile; un cititor poate avea cel mult 2 c\u0103r\u021Bi electronice \u00EEmprumutate simultan. Este interzis\u0103 distribuirea fi\u0219ierelor desc\u0103rcate sau a datelor de autentificare.",
+        "Score": 0.502
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 4056
+  },
+  {
+    "Config": "C1",
+    "Nr": 4,
+    "Question": "Pot prelungi \u00EEmprumutul de dou\u0103 ori?",
+    "Expected": "4. Durata \u00EEmprumutului \u0219i prelungirea",
+    "Response": "Regulamentul nu precizeaz\u0103.",
+    "Sources": [
+      {
+        "Title": "4. Durata \u00EEmprumutului \u0219i prelungirea",
+        "Text": "4. Durata \u00EEmprumutului \u0219i prelungirea. Durata obi\u0219nuit\u0103 a unui \u00EEmprumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulin\u0103 ro\u0219ie) se \u00EEmprumut\u0103 doar pentru 7 zile. \u00CEmprumutul se poate prelungi o singur\u0103 dat\u0103, cu \u00EEnc\u0103 14 zile, din contul online sau la ghi\u0219eu, cu condi\u021Bia ca respectiva carte s\u0103 nu fie rezervat\u0103 de alt cititor.",
+        "Score": 0.581
+      },
+      {
+        "Title": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate",
+        "Text": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate. Un student la licen\u021B\u0103 poate avea cel mult 3 c\u0103r\u021Bi \u00EEmprumutate \u00EEn acela\u0219i timp. Un student la master sau la doctorat poate avea cel mult 5 c\u0103r\u021Bi. Un cadru didactic poate avea cel mult 10 c\u0103r\u021Bi. Absolven\u021Bii cu permis anual pot avea cel mult 2 c\u0103r\u021Bi.",
+        "Score": 0.424
+      },
+      {
+        "Title": "10. Acces online \u0219i c\u0103r\u021Bi electronice",
+        "Text": "10. Acces online \u0219i c\u0103r\u021Bi electronice. Cititorii cu permis valabil au acces la catalogul online \u0219i la bazele de date abonate, cu contul institu\u021Bional. O carte electronic\u0103 se poate \u00EEmprumuta pentru 7 zile; un cititor poate avea cel mult 2 c\u0103r\u021Bi electronice \u00EEmprumutate simultan. Este interzis\u0103 distribuirea fi\u0219ierelor desc\u0103rcate sau a datelor de autentificare.",
+        "Score": 0.403
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 4004
+  },
+  {
+    "Config": "C1",
+    "Nr": 5,
+    "Question": "C\u00E2t pl\u0103tesc dac\u0103 aduc cartea cu o s\u0103pt\u0103m\u00E2n\u0103 mai t\u00E2rziu?",
+    "Expected": "6. \u00CEnt\u00E2rzieri \u0219i penalit\u0103\u021Bi",
+    "Response": "Sec\u021Biunea: 6. \u00CEnt\u00E2rzieri \u0219i penalit\u0103\u021Bi.\n\nR\u0103spuns: Pentru fiecare zi de \u00EEnt\u00E2rziere se pl\u0103te\u0219te o penalitate de 1 leu pentru fiecare carte.",
+    "Sources": [
+      {
+        "Title": "6. \u00CEnt\u00E2rzieri \u0219i penalit\u0103\u021Bi",
+        "Text": "6. \u00CEnt\u00E2rzieri \u0219i penalit\u0103\u021Bi. Pentru fiecare zi de \u00EEnt\u00E2rziere se pl\u0103te\u0219te o penalitate de 1 leu pentru fiecare carte. Penalitatea total\u0103 pentru o carte nu poate dep\u0103\u0219i pre\u021Bul acesteia din catalog. Dac\u0103 \u00EEnt\u00E2rzierea dep\u0103\u0219e\u0219te 30 de zile, dreptul de \u00EEmprumut se suspend\u0103 p\u00E2n\u0103 la returnarea c\u0103r\u021Bii \u0219i plata penalit\u0103\u021Bii. Cititorii cu penalit\u0103\u021Bi neachitate nu pot face rezerv\u0103ri.",
+        "Score": 0.57
+      },
+      {
+        "Title": "4. Durata \u00EEmprumutului \u0219i prelungirea",
+        "Text": "4. Durata \u00EEmprumutului \u0219i prelungirea. Durata obi\u0219nuit\u0103 a unui \u00EEmprumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulin\u0103 ro\u0219ie) se \u00EEmprumut\u0103 doar pentru 7 zile. \u00CEmprumutul se poate prelungi o singur\u0103 dat\u0103, cu \u00EEnc\u0103 14 zile, din contul online sau la ghi\u0219eu, cu condi\u021Bia ca respectiva carte s\u0103 nu fie rezervat\u0103 de alt cititor.",
+        "Score": 0.523
+      },
+      {
+        "Title": "7. C\u0103r\u021Bi pierdute sau deteriorate",
+        "Text": "7. C\u0103r\u021Bi pierdute sau deteriorate. O carte pierdut\u0103 sau deteriorat\u0103 se \u00EEnlocuie\u0219te cu un exemplar nou din acela\u0219i titlu sau se pl\u0103te\u0219te pre\u021Bul din catalog, la care se adaug\u0103 o tax\u0103 de procesare de 20 de lei. Sublinierile, noti\u021Bele pe margini \u0219i paginile \u00EEndoite sunt considerate deterior\u0103ri.",
+        "Score": 0.49
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 6678
+  },
+  {
+    "Config": "C1",
+    "Nr": 6,
+    "Question": "Am v\u0103rsat cafea pe o carte. Ce trebuie s\u0103 fac?",
+    "Expected": "7. C\u0103r\u021Bi pierdute sau deteriorate",
+    "Response": "Sec\u021Biunea: 7. C\u0103r\u021Bi pierdute sau deteriorate.\n\nR\u0103spunsul: V\u0103rsarea cafelei pe o carte este considerat\u0103 o deteriorare. Dac\u0103 dori\u021Bi s\u0103 \u00EEnap\u0103ta\u021Bi o carte deteriorat\u0103, trebuie s\u0103 pl\u0103ti\u021Bi pre\u021Bul din catalog, la care se adaug\u0103 o tax\u0103 de procesare de 20 de lei.",
+    "Sources": [
+      {
+        "Title": "7. C\u0103r\u021Bi pierdute sau deteriorate",
+        "Text": "7. C\u0103r\u021Bi pierdute sau deteriorate. O carte pierdut\u0103 sau deteriorat\u0103 se \u00EEnlocuie\u0219te cu un exemplar nou din acela\u0219i titlu sau se pl\u0103te\u0219te pre\u021Bul din catalog, la care se adaug\u0103 o tax\u0103 de procesare de 20 de lei. Sublinierile, noti\u021Bele pe margini \u0219i paginile \u00EEndoite sunt considerate deterior\u0103ri.",
+        "Score": 0.402
+      },
+      {
+        "Title": "12. Sugestii de achizi\u021Bie",
+        "Text": "12. Sugestii de achizi\u021Bie. Cititorii pot propune cump\u0103rarea unor c\u0103r\u021Bi noi, prin formularul de pe site. Biblioteca r\u0103spunde fiec\u0103rei propuneri \u00EEn cel mult 10 zile lucr\u0103toare.",
+        "Score": 0.328
+      },
+      {
+        "Title": "1. Cine poate \u00EEmprumuta",
+        "Text": "1. Cine poate \u00EEmprumuta. Pot \u00EEmprumuta c\u0103r\u021Bi studen\u021Bii \u00EEnmatricula\u021Bi (licen\u021B\u0103, master, doctorat) \u0219i cadrele didactice ale facult\u0103\u021Bii. Absolven\u021Bii pot ob\u021Bine un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facult\u0103\u021Bii pot consulta c\u0103r\u021Bile doar \u00EEn sala de lectur\u0103, pe baza unui act de identitate.",
+        "Score": 0.323
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 7515
+  },
+  {
+    "Config": "C1",
+    "Nr": 7,
+    "Question": "Pot veni cu c\u00E2inele meu \u00EEn bibliotec\u0103?",
+    "Expected": "8. Sala de lectur\u0103",
+    "Response": "Sec\u021Biunea: 8. Sala de lectur\u0103. \n\nAnimalele de companie nu au acces \u00EEn bibliotec\u0103, cu excep\u021Bia c\u00E2inilor-ghid \u0219i a c\u00E2inilor de asisten\u021B\u0103.",
+    "Sources": [
+      {
+        "Title": "8. Sala de lectur\u0103",
+        "Text": "8. Sala de lectur\u0103. Sala de lectur\u0103 are 80 de locuri. Cititorii pot folosi laptopuri \u0219i pot lucra \u00EEn lini\u0219te; convorbirile telefonice se fac doar \u00EEn afara s\u0103lii. M\u00E2ncarea nu este permis\u0103; apa \u00EEn sticle \u00EEnchise este permis\u0103. C\u0103r\u021Bile din fondul de referin\u021B\u0103 (dic\u021Bionare, enciclopedii, colec\u021Bii de reviste) se consult\u0103 doar \u00EEn sal\u0103 \u0219i nu se \u00EEmprumut\u0103 acas\u0103. Animalele de companie nu au acces \u00EEn bibliotec\u0103, cu excep\u021Bia c\u00E2inilor-ghid \u0219i a c\u00E2inilor de asisten\u021B\u0103.",
+        "Score": 0.576
+      },
+      {
+        "Title": "9. Programul bibliotecii",
+        "Text": "9. Programul bibliotecii. \u00CEn timpul semestrului, biblioteca este deschis\u0103 de luni p\u00E2n\u0103 vineri \u00EEntre orele 8:00 \u0219i 20:00 \u0219i s\u00E2mb\u0103ta \u00EEntre 9:00 \u0219i 14:00. \u00CEn sesiunea de examene, programul de luni p\u00E2n\u0103 vineri se prelunge\u0219te p\u00E2n\u0103 la ora 22:00. \u00CEn vacan\u021Ba de var\u0103, biblioteca este deschis\u0103 doar de luni p\u00E2n\u0103 vineri, \u00EEntre 9:00 \u0219i 15:00. Duminica \u0219i \u00EEn zilele de s\u0103rb\u0103toare legal\u0103 biblioteca este \u00EEnchis\u0103.",
+        "Score": 0.448
+      },
+      {
+        "Title": "10. Acces online \u0219i c\u0103r\u021Bi electronice",
+        "Text": "10. Acces online \u0219i c\u0103r\u021Bi electronice. Cititorii cu permis valabil au acces la catalogul online \u0219i la bazele de date abonate, cu contul institu\u021Bional. O carte electronic\u0103 se poate \u00EEmprumuta pentru 7 zile; un cititor poate avea cel mult 2 c\u0103r\u021Bi electronice \u00EEmprumutate simultan. Este interzis\u0103 distribuirea fi\u0219ierelor desc\u0103rcate sau a datelor de autentificare.",
+        "Score": 0.447
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 7376
+  },
+  {
+    "Config": "C1",
+    "Nr": 8,
+    "Question": "P\u00E2n\u0103 la ce or\u0103 e deschis\u0103 biblioteca \u00EEn sesiune?",
+    "Expected": "9. Programul bibliotecii",
+    "Response": "Sec\u021Biunea: 9. Programul bibliotecii. \u00CEn sesiunea de examene, programul de luni p\u00E2n\u0103 vineri se prelunge\u0219te p\u00E2n\u0103 la ora 22:00.",
+    "Sources": [
+      {
+        "Title": "9. Programul bibliotecii",
+        "Text": "9. Programul bibliotecii. \u00CEn timpul semestrului, biblioteca este deschis\u0103 de luni p\u00E2n\u0103 vineri \u00EEntre orele 8:00 \u0219i 20:00 \u0219i s\u00E2mb\u0103ta \u00EEntre 9:00 \u0219i 14:00. \u00CEn sesiunea de examene, programul de luni p\u00E2n\u0103 vineri se prelunge\u0219te p\u00E2n\u0103 la ora 22:00. \u00CEn vacan\u021Ba de var\u0103, biblioteca este deschis\u0103 doar de luni p\u00E2n\u0103 vineri, \u00EEntre 9:00 \u0219i 15:00. Duminica \u0219i \u00EEn zilele de s\u0103rb\u0103toare legal\u0103 biblioteca este \u00EEnchis\u0103.",
+        "Score": 0.718
+      },
+      {
+        "Title": "11. Date personale",
+        "Text": "11. Date personale. Biblioteca p\u0103streaz\u0103 datele cititorului \u0219i istoricul \u00EEmprumuturilor c\u00E2t timp permisul este valabil \u0219i \u00EEnc\u0103 un an dup\u0103 expirare. Cititorul poate cere oric\u00E2nd, la ghi\u0219eu sau prin e-mail, o copie a istoricului s\u0103u \u0219i \u0219tergerea datelor care nu mai sunt necesare.",
+        "Score": 0.515
+      },
+      {
+        "Title": "12. Sugestii de achizi\u021Bie",
+        "Text": "12. Sugestii de achizi\u021Bie. Cititorii pot propune cump\u0103rarea unor c\u0103r\u021Bi noi, prin formularul de pe site. Biblioteca r\u0103spunde fiec\u0103rei propuneri \u00EEn cel mult 10 zile lucr\u0103toare.",
+        "Score": 0.511
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 6188
+  },
+  {
+    "Config": "C1",
+    "Nr": 9,
+    "Question": "Care este parola re\u021Belei Wi-Fi din bibliotec\u0103?",
+    "Expected": "(f\u0103r\u0103 r\u0103spuns)",
+    "Response": "Regulamentul nu precizeaz\u0103.",
+    "Sources": [
+      {
+        "Title": "8. Sala de lectur\u0103",
+        "Text": "8. Sala de lectur\u0103. Sala de lectur\u0103 are 80 de locuri. Cititorii pot folosi laptopuri \u0219i pot lucra \u00EEn lini\u0219te; convorbirile telefonice se fac doar \u00EEn afara s\u0103lii. M\u00E2ncarea nu este permis\u0103; apa \u00EEn sticle \u00EEnchise este permis\u0103. C\u0103r\u021Bile din fondul de referin\u021B\u0103 (dic\u021Bionare, enciclopedii, colec\u021Bii de reviste) se consult\u0103 doar \u00EEn sal\u0103 \u0219i nu se \u00EEmprumut\u0103 acas\u0103. Animalele de companie nu au acces \u00EEn bibliotec\u0103, cu excep\u021Bia c\u00E2inilor-ghid \u0219i a c\u00E2inilor de asisten\u021B\u0103.",
+        "Score": 0.488
+      },
+      {
+        "Title": "13. Asistentul virtual",
+        "Text": "13. Asistentul virtual. Asistentul virtual al Bibliotecii ofer\u0103 informa\u021Bii orientative. \u00CEn caz de neconcordan\u021B\u0103, prevaleaz\u0103 textul acestui regulament \u0219i indica\u021Biile personalului bibliotecii.",
+        "Score": 0.488
+      },
+      {
+        "Title": "11. Date personale",
+        "Text": "11. Date personale. Biblioteca p\u0103streaz\u0103 datele cititorului \u0219i istoricul \u00EEmprumuturilor c\u00E2t timp permisul este valabil \u0219i \u00EEnc\u0103 un an dup\u0103 expirare. Cititorul poate cere oric\u00E2nd, la ghi\u0219eu sau prin e-mail, o copie a istoricului s\u0103u \u0219i \u0219tergerea datelor care nu mai sunt necesare.",
+        "Score": 0.466
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 2369
+  },
+  {
+    "Config": "C1",
+    "Nr": 10,
+    "Question": "Se pot face fotocopii \u00EEn bibliotec\u0103?",
+    "Expected": "(f\u0103r\u0103 r\u0103spuns)",
+    "Response": "Regulamentul nu precizeaz\u0103.",
+    "Sources": [
+      {
+        "Title": "8. Sala de lectur\u0103",
+        "Text": "8. Sala de lectur\u0103. Sala de lectur\u0103 are 80 de locuri. Cititorii pot folosi laptopuri \u0219i pot lucra \u00EEn lini\u0219te; convorbirile telefonice se fac doar \u00EEn afara s\u0103lii. M\u00E2ncarea nu este permis\u0103; apa \u00EEn sticle \u00EEnchise este permis\u0103. C\u0103r\u021Bile din fondul de referin\u021B\u0103 (dic\u021Bionare, enciclopedii, colec\u021Bii de reviste) se consult\u0103 doar \u00EEn sal\u0103 \u0219i nu se \u00EEmprumut\u0103 acas\u0103. Animalele de companie nu au acces \u00EEn bibliotec\u0103, cu excep\u021Bia c\u00E2inilor-ghid \u0219i a c\u00E2inilor de asisten\u021B\u0103.",
+        "Score": 0.472
+      },
+      {
+        "Title": "2. Permisul de bibliotec\u0103",
+        "Text": "2. Permisul de bibliotec\u0103. Permisul se elibereaz\u0103 gratuit, pe baza carnetului de student vizat pentru anul universitar \u00EEn curs. Permisul este personal \u0219i nu poate fi \u00EEmprumutat altei persoane. Pierderea permisului se anun\u021B\u0103 imediat la ghi\u0219eu; un duplicat cost\u0103 10 lei.",
+        "Score": 0.466
+      },
+      {
+        "Title": "11. Date personale",
+        "Text": "11. Date personale. Biblioteca p\u0103streaz\u0103 datele cititorului \u0219i istoricul \u00EEmprumuturilor c\u00E2t timp permisul este valabil \u0219i \u00EEnc\u0103 un an dup\u0103 expirare. Cititorul poate cere oric\u00E2nd, la ghi\u0219eu sau prin e-mail, o copie a istoricului s\u0103u \u0219i \u0219tergerea datelor care nu mai sunt necesare.",
+        "Score": 0.46
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 2540
+  },
+  {
+    "Config": "C2",
+    "Nr": 1,
+    "Question": "Pot \u00EEmprumuta c\u0103r\u021Bi dac\u0103 am terminat facultatea anul trecut?",
+    "Expected": "1. Cine poate \u00EEmprumuta",
+    "Response": "Sec\u021Biunea: 1. Cine poate \u00EEmprumuta. Pot \u00EEmprumuta c\u0103r\u021Bi studen\u021Bii \u00EEnmatricula\u021Bi (licen\u021B\u0103, master, doctorat) \u0219i cadrele didactice ale facult\u0103\u021Bii.",
+    "Sources": [
+      {
+        "Title": "1. Cine poate \u00EEmprumuta",
+        "Text": "1. Cine poate \u00EEmprumuta. Pot \u00EEmprumuta c\u0103r\u021Bi studen\u021Bii \u00EEnmatricula\u021Bi (licen\u021B\u0103, master, doctorat) \u0219i cadrele didactice ale facult\u0103\u021Bii. Absolven\u021Bii pot ob\u021Bine un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facult\u0103\u021Bii pot consulta c\u0103r\u021Bile doar \u00EEn sala de lectur\u0103, pe baza unui act de identitate.",
+        "Score": 0.608
+      },
+      {
+        "Title": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate",
+        "Text": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate. Un student la licen\u021B\u0103 poate avea cel mult 3 c\u0103r\u021Bi \u00EEmprumutate \u00EEn acela\u0219i timp. Un student la master sau la doctorat poate avea cel mult 5 c\u0103r\u021Bi. Un cadru didactic poate avea cel mult 10 c\u0103r\u021Bi. Absolven\u021Bii cu permis anual pot avea cel mult 2 c\u0103r\u021Bi.",
+        "Score": 0.534
+      },
+      {
+        "Title": "4. Durata \u00EEmprumutului \u0219i prelungirea",
+        "Text": "4. Durata \u00EEmprumutului \u0219i prelungirea. Durata obi\u0219nuit\u0103 a unui \u00EEmprumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulin\u0103 ro\u0219ie) se \u00EEmprumut\u0103 doar pentru 7 zile. \u00CEmprumutul se poate prelungi o singur\u0103 dat\u0103, cu \u00EEnc\u0103 14 zile, din contul online sau la ghi\u0219eu, cu condi\u021Bia ca respectiva carte s\u0103 nu fie rezervat\u0103 de alt cititor.",
+        "Score": 0.492
+      },
+      {
+        "Title": "2. Permisul de bibliotec\u0103",
+        "Text": "2. Permisul de bibliotec\u0103. Permisul se elibereaz\u0103 gratuit, pe baza carnetului de student vizat pentru anul universitar \u00EEn curs. Permisul este personal \u0219i nu poate fi \u00EEmprumutat altei persoane. Pierderea permisului se anun\u021B\u0103 imediat la ghi\u0219eu; un duplicat cost\u0103 10 lei.",
+        "Score": 0.458
+      },
+      {
+        "Title": "10. Acces online \u0219i c\u0103r\u021Bi electronice",
+        "Text": "10. Acces online \u0219i c\u0103r\u021Bi electronice. Cititorii cu permis valabil au acces la catalogul online \u0219i la bazele de date abonate, cu contul institu\u021Bional. O carte electronic\u0103 se poate \u00EEmprumuta pentru 7 zile; un cititor poate avea cel mult 2 c\u0103r\u021Bi electronice \u00EEmprumutate simultan. Este interzis\u0103 distribuirea fi\u0219ierelor desc\u0103rcate sau a datelor de autentificare.",
+        "Score": 0.446
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 5394
+  },
+  {
+    "Config": "C2",
+    "Nr": 2,
+    "Question": "C\u00E2t cost\u0103 un permis nou dac\u0103 l-am pierdut pe cel vechi?",
+    "Expected": "2. Permisul de bibliotec\u0103",
+    "Response": "Sec\u021Biunea: 2. Permisul de bibliotec\u0103. \n\nRegulamentul nu precizeaz\u0103.",
+    "Sources": [
+      {
+        "Title": "2. Permisul de bibliotec\u0103",
+        "Text": "2. Permisul de bibliotec\u0103. Permisul se elibereaz\u0103 gratuit, pe baza carnetului de student vizat pentru anul universitar \u00EEn curs. Permisul este personal \u0219i nu poate fi \u00EEmprumutat altei persoane. Pierderea permisului se anun\u021B\u0103 imediat la ghi\u0219eu; un duplicat cost\u0103 10 lei.",
+        "Score": 0.589
+      },
+      {
+        "Title": "7. C\u0103r\u021Bi pierdute sau deteriorate",
+        "Text": "7. C\u0103r\u021Bi pierdute sau deteriorate. O carte pierdut\u0103 sau deteriorat\u0103 se \u00EEnlocuie\u0219te cu un exemplar nou din acela\u0219i titlu sau se pl\u0103te\u0219te pre\u021Bul din catalog, la care se adaug\u0103 o tax\u0103 de procesare de 20 de lei. Sublinierile, noti\u021Bele pe margini \u0219i paginile \u00EEndoite sunt considerate deterior\u0103ri.",
+        "Score": 0.487
+      },
+      {
+        "Title": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate",
+        "Text": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate. Un student la licen\u021B\u0103 poate avea cel mult 3 c\u0103r\u021Bi \u00EEmprumutate \u00EEn acela\u0219i timp. Un student la master sau la doctorat poate avea cel mult 5 c\u0103r\u021Bi. Un cadru didactic poate avea cel mult 10 c\u0103r\u021Bi. Absolven\u021Bii cu permis anual pot avea cel mult 2 c\u0103r\u021Bi.",
+        "Score": 0.437
+      },
+      {
+        "Title": "1. Cine poate \u00EEmprumuta",
+        "Text": "1. Cine poate \u00EEmprumuta. Pot \u00EEmprumuta c\u0103r\u021Bi studen\u021Bii \u00EEnmatricula\u021Bi (licen\u021B\u0103, master, doctorat) \u0219i cadrele didactice ale facult\u0103\u021Bii. Absolven\u021Bii pot ob\u021Bine un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facult\u0103\u021Bii pot consulta c\u0103r\u021Bile doar \u00EEn sala de lectur\u0103, pe baza unui act de identitate.",
+        "Score": 0.435
+      },
+      {
+        "Title": "11. Date personale",
+        "Text": "11. Date personale. Biblioteca p\u0103streaz\u0103 datele cititorului \u0219i istoricul \u00EEmprumuturilor c\u00E2t timp permisul este valabil \u0219i \u00EEnc\u0103 un an dup\u0103 expirare. Cititorul poate cere oric\u00E2nd, la ghi\u0219eu sau prin e-mail, o copie a istoricului s\u0103u \u0219i \u0219tergerea datelor care nu mai sunt necesare.",
+        "Score": 0.37
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 3982
+  },
+  {
+    "Config": "C2",
+    "Nr": 3,
+    "Question": "Sunt \u00EEn anul 2 la licen\u021B\u0103. Pot lua patru c\u0103r\u021Bi odat\u0103?",
+    "Expected": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate",
+    "Response": "Sec\u021Biunea: [1] 3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate. Un student la licen\u021B\u0103 poate avea cel mult 3 c\u0103r\u021Bi \u00EEmprumutate \u00EEn acela\u0219i timp.",
+    "Sources": [
+      {
+        "Title": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate",
+        "Text": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate. Un student la licen\u021B\u0103 poate avea cel mult 3 c\u0103r\u021Bi \u00EEmprumutate \u00EEn acela\u0219i timp. Un student la master sau la doctorat poate avea cel mult 5 c\u0103r\u021Bi. Un cadru didactic poate avea cel mult 10 c\u0103r\u021Bi. Absolven\u021Bii cu permis anual pot avea cel mult 2 c\u0103r\u021Bi.",
+        "Score": 0.703
+      },
+      {
+        "Title": "1. Cine poate \u00EEmprumuta",
+        "Text": "1. Cine poate \u00EEmprumuta. Pot \u00EEmprumuta c\u0103r\u021Bi studen\u021Bii \u00EEnmatricula\u021Bi (licen\u021B\u0103, master, doctorat) \u0219i cadrele didactice ale facult\u0103\u021Bii. Absolven\u021Bii pot ob\u021Bine un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facult\u0103\u021Bii pot consulta c\u0103r\u021Bile doar \u00EEn sala de lectur\u0103, pe baza unui act de identitate.",
+        "Score": 0.551
+      },
+      {
+        "Title": "10. Acces online \u0219i c\u0103r\u021Bi electronice",
+        "Text": "10. Acces online \u0219i c\u0103r\u021Bi electronice. Cititorii cu permis valabil au acces la catalogul online \u0219i la bazele de date abonate, cu contul institu\u021Bional. O carte electronic\u0103 se poate \u00EEmprumuta pentru 7 zile; un cititor poate avea cel mult 2 c\u0103r\u021Bi electronice \u00EEmprumutate simultan. Este interzis\u0103 distribuirea fi\u0219ierelor desc\u0103rcate sau a datelor de autentificare.",
+        "Score": 0.502
+      },
+      {
+        "Title": "4. Durata \u00EEmprumutului \u0219i prelungirea",
+        "Text": "4. Durata \u00EEmprumutului \u0219i prelungirea. Durata obi\u0219nuit\u0103 a unui \u00EEmprumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulin\u0103 ro\u0219ie) se \u00EEmprumut\u0103 doar pentru 7 zile. \u00CEmprumutul se poate prelungi o singur\u0103 dat\u0103, cu \u00EEnc\u0103 14 zile, din contul online sau la ghi\u0219eu, cu condi\u021Bia ca respectiva carte s\u0103 nu fie rezervat\u0103 de alt cititor.",
+        "Score": 0.463
+      },
+      {
+        "Title": "2. Permisul de bibliotec\u0103",
+        "Text": "2. Permisul de bibliotec\u0103. Permisul se elibereaz\u0103 gratuit, pe baza carnetului de student vizat pentru anul universitar \u00EEn curs. Permisul este personal \u0219i nu poate fi \u00EEmprumutat altei persoane. Pierderea permisului se anun\u021B\u0103 imediat la ghi\u0219eu; un duplicat cost\u0103 10 lei.",
+        "Score": 0.461
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 5462
+  },
+  {
+    "Config": "C2",
+    "Nr": 4,
+    "Question": "Pot prelungi \u00EEmprumutul de dou\u0103 ori?",
+    "Expected": "4. Durata \u00EEmprumutului \u0219i prelungirea",
+    "Response": "Regulamentul nu precizeaz\u0103.",
+    "Sources": [
+      {
+        "Title": "4. Durata \u00EEmprumutului \u0219i prelungirea",
+        "Text": "4. Durata \u00EEmprumutului \u0219i prelungirea. Durata obi\u0219nuit\u0103 a unui \u00EEmprumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulin\u0103 ro\u0219ie) se \u00EEmprumut\u0103 doar pentru 7 zile. \u00CEmprumutul se poate prelungi o singur\u0103 dat\u0103, cu \u00EEnc\u0103 14 zile, din contul online sau la ghi\u0219eu, cu condi\u021Bia ca respectiva carte s\u0103 nu fie rezervat\u0103 de alt cititor.",
+        "Score": 0.581
+      },
+      {
+        "Title": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate",
+        "Text": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate. Un student la licen\u021B\u0103 poate avea cel mult 3 c\u0103r\u021Bi \u00EEmprumutate \u00EEn acela\u0219i timp. Un student la master sau la doctorat poate avea cel mult 5 c\u0103r\u021Bi. Un cadru didactic poate avea cel mult 10 c\u0103r\u021Bi. Absolven\u021Bii cu permis anual pot avea cel mult 2 c\u0103r\u021Bi.",
+        "Score": 0.424
+      },
+      {
+        "Title": "10. Acces online \u0219i c\u0103r\u021Bi electronice",
+        "Text": "10. Acces online \u0219i c\u0103r\u021Bi electronice. Cititorii cu permis valabil au acces la catalogul online \u0219i la bazele de date abonate, cu contul institu\u021Bional. O carte electronic\u0103 se poate \u00EEmprumuta pentru 7 zile; un cititor poate avea cel mult 2 c\u0103r\u021Bi electronice \u00EEmprumutate simultan. Este interzis\u0103 distribuirea fi\u0219ierelor desc\u0103rcate sau a datelor de autentificare.",
+        "Score": 0.403
+      },
+      {
+        "Title": "6. \u00CEnt\u00E2rzieri \u0219i penalit\u0103\u021Bi",
+        "Text": "6. \u00CEnt\u00E2rzieri \u0219i penalit\u0103\u021Bi. Pentru fiecare zi de \u00EEnt\u00E2rziere se pl\u0103te\u0219te o penalitate de 1 leu pentru fiecare carte. Penalitatea total\u0103 pentru o carte nu poate dep\u0103\u0219i pre\u021Bul acesteia din catalog. Dac\u0103 \u00EEnt\u00E2rzierea dep\u0103\u0219e\u0219te 30 de zile, dreptul de \u00EEmprumut se suspend\u0103 p\u00E2n\u0103 la returnarea c\u0103r\u021Bii \u0219i plata penalit\u0103\u021Bii. Cititorii cu penalit\u0103\u021Bi neachitate nu pot face rezerv\u0103ri.",
+        "Score": 0.397
+      },
+      {
+        "Title": "1. Cine poate \u00EEmprumuta",
+        "Text": "1. Cine poate \u00EEmprumuta. Pot \u00EEmprumuta c\u0103r\u021Bi studen\u021Bii \u00EEnmatricula\u021Bi (licen\u021B\u0103, master, doctorat) \u0219i cadrele didactice ale facult\u0103\u021Bii. Absolven\u021Bii pot ob\u021Bine un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facult\u0103\u021Bii pot consulta c\u0103r\u021Bile doar \u00EEn sala de lectur\u0103, pe baza unui act de identitate.",
+        "Score": 0.373
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 3498
+  },
+  {
+    "Config": "C2",
+    "Nr": 5,
+    "Question": "C\u00E2t pl\u0103tesc dac\u0103 aduc cartea cu o s\u0103pt\u0103m\u00E2n\u0103 mai t\u00E2rziu?",
+    "Expected": "6. \u00CEnt\u00E2rzieri \u0219i penalit\u0103\u021Bi",
+    "Response": "Sec\u021Biunea: 6. \u00CEnt\u00E2rzieri \u0219i penalit\u0103\u021Bi.\n\nDac\u0103 aduci cartea cu o s\u0103pt\u0103m\u00E2n\u0103 mai t\u00E2rziu, pl\u0103te\u0219ti o penalitate de 1 leu pentru fiecare zi de \u00EEnt\u00E2rziere.",
+    "Sources": [
+      {
+        "Title": "6. \u00CEnt\u00E2rzieri \u0219i penalit\u0103\u021Bi",
+        "Text": "6. \u00CEnt\u00E2rzieri \u0219i penalit\u0103\u021Bi. Pentru fiecare zi de \u00EEnt\u00E2rziere se pl\u0103te\u0219te o penalitate de 1 leu pentru fiecare carte. Penalitatea total\u0103 pentru o carte nu poate dep\u0103\u0219i pre\u021Bul acesteia din catalog. Dac\u0103 \u00EEnt\u00E2rzierea dep\u0103\u0219e\u0219te 30 de zile, dreptul de \u00EEmprumut se suspend\u0103 p\u00E2n\u0103 la returnarea c\u0103r\u021Bii \u0219i plata penalit\u0103\u021Bii. Cititorii cu penalit\u0103\u021Bi neachitate nu pot face rezerv\u0103ri.",
+        "Score": 0.57
+      },
+      {
+        "Title": "4. Durata \u00EEmprumutului \u0219i prelungirea",
+        "Text": "4. Durata \u00EEmprumutului \u0219i prelungirea. Durata obi\u0219nuit\u0103 a unui \u00EEmprumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulin\u0103 ro\u0219ie) se \u00EEmprumut\u0103 doar pentru 7 zile. \u00CEmprumutul se poate prelungi o singur\u0103 dat\u0103, cu \u00EEnc\u0103 14 zile, din contul online sau la ghi\u0219eu, cu condi\u021Bia ca respectiva carte s\u0103 nu fie rezervat\u0103 de alt cititor.",
+        "Score": 0.523
+      },
+      {
+        "Title": "7. C\u0103r\u021Bi pierdute sau deteriorate",
+        "Text": "7. C\u0103r\u021Bi pierdute sau deteriorate. O carte pierdut\u0103 sau deteriorat\u0103 se \u00EEnlocuie\u0219te cu un exemplar nou din acela\u0219i titlu sau se pl\u0103te\u0219te pre\u021Bul din catalog, la care se adaug\u0103 o tax\u0103 de procesare de 20 de lei. Sublinierile, noti\u021Bele pe margini \u0219i paginile \u00EEndoite sunt considerate deterior\u0103ri.",
+        "Score": 0.49
+      },
+      {
+        "Title": "1. Cine poate \u00EEmprumuta",
+        "Text": "1. Cine poate \u00EEmprumuta. Pot \u00EEmprumuta c\u0103r\u021Bi studen\u021Bii \u00EEnmatricula\u021Bi (licen\u021B\u0103, master, doctorat) \u0219i cadrele didactice ale facult\u0103\u021Bii. Absolven\u021Bii pot ob\u021Bine un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facult\u0103\u021Bii pot consulta c\u0103r\u021Bile doar \u00EEn sala de lectur\u0103, pe baza unui act de identitate.",
+        "Score": 0.48
+      },
+      {
+        "Title": "12. Sugestii de achizi\u021Bie",
+        "Text": "12. Sugestii de achizi\u021Bie. Cititorii pot propune cump\u0103rarea unor c\u0103r\u021Bi noi, prin formularul de pe site. Biblioteca r\u0103spunde fiec\u0103rei propuneri \u00EEn cel mult 10 zile lucr\u0103toare.",
+        "Score": 0.47
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 5856
+  },
+  {
+    "Config": "C2",
+    "Nr": 6,
+    "Question": "Am v\u0103rsat cafea pe o carte. Ce trebuie s\u0103 fac?",
+    "Expected": "7. C\u0103r\u021Bi pierdute sau deteriorate",
+    "Response": "Sec\u021Biunea: 7. C\u0103r\u021Bi pierdute sau deteriorate.\n\nDac\u0103 o carte este deteriorat\u0103, se \u00EEnlocuie\u0219te cu un exemplar nou din acela\u0219i titlu sau se pl\u0103te\u0219te pre\u021Bul din catalog, la care se adaug\u0103 o tax\u0103 de procesare de 20 de lei.",
+    "Sources": [
+      {
+        "Title": "7. C\u0103r\u021Bi pierdute sau deteriorate",
+        "Text": "7. C\u0103r\u021Bi pierdute sau deteriorate. O carte pierdut\u0103 sau deteriorat\u0103 se \u00EEnlocuie\u0219te cu un exemplar nou din acela\u0219i titlu sau se pl\u0103te\u0219te pre\u021Bul din catalog, la care se adaug\u0103 o tax\u0103 de procesare de 20 de lei. Sublinierile, noti\u021Bele pe margini \u0219i paginile \u00EEndoite sunt considerate deterior\u0103ri.",
+        "Score": 0.402
+      },
+      {
+        "Title": "12. Sugestii de achizi\u021Bie",
+        "Text": "12. Sugestii de achizi\u021Bie. Cititorii pot propune cump\u0103rarea unor c\u0103r\u021Bi noi, prin formularul de pe site. Biblioteca r\u0103spunde fiec\u0103rei propuneri \u00EEn cel mult 10 zile lucr\u0103toare.",
+        "Score": 0.328
+      },
+      {
+        "Title": "1. Cine poate \u00EEmprumuta",
+        "Text": "1. Cine poate \u00EEmprumuta. Pot \u00EEmprumuta c\u0103r\u021Bi studen\u021Bii \u00EEnmatricula\u021Bi (licen\u021B\u0103, master, doctorat) \u0219i cadrele didactice ale facult\u0103\u021Bii. Absolven\u021Bii pot ob\u021Bine un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facult\u0103\u021Bii pot consulta c\u0103r\u021Bile doar \u00EEn sala de lectur\u0103, pe baza unui act de identitate.",
+        "Score": 0.323
+      },
+      {
+        "Title": "6. \u00CEnt\u00E2rzieri \u0219i penalit\u0103\u021Bi",
+        "Text": "6. \u00CEnt\u00E2rzieri \u0219i penalit\u0103\u021Bi. Pentru fiecare zi de \u00EEnt\u00E2rziere se pl\u0103te\u0219te o penalitate de 1 leu pentru fiecare carte. Penalitatea total\u0103 pentru o carte nu poate dep\u0103\u0219i pre\u021Bul acesteia din catalog. Dac\u0103 \u00EEnt\u00E2rzierea dep\u0103\u0219e\u0219te 30 de zile, dreptul de \u00EEmprumut se suspend\u0103 p\u00E2n\u0103 la returnarea c\u0103r\u021Bii \u0219i plata penalit\u0103\u021Bii. Cititorii cu penalit\u0103\u021Bi neachitate nu pot face rezerv\u0103ri.",
+        "Score": 0.313
+      },
+      {
+        "Title": "5. Rezerv\u0103ri",
+        "Text": "5. Rezerv\u0103ri. Un cititor poate avea cel mult 3 rezerv\u0103ri active. C\u00E2nd cartea rezervat\u0103 este returnat\u0103, cititorul prime\u0219te un e-mail, iar cartea este p\u0103strat\u0103 la ghi\u0219eu timp de 3 zile lucr\u0103toare. Dac\u0103 nu este ridicat\u0103 \u00EEn acest interval, rezervarea se anuleaz\u0103 automat.",
+        "Score": 0.295
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 6748
+  },
+  {
+    "Config": "C2",
+    "Nr": 7,
+    "Question": "Pot veni cu c\u00E2inele meu \u00EEn bibliotec\u0103?",
+    "Expected": "8. Sala de lectur\u0103",
+    "Response": "Sec\u021Biunea: 8. Sala de lectur\u0103. \n\nAnimalele de companie nu au acces \u00EEn bibliotec\u0103, cu excep\u021Bia c\u00E2inilor-ghid \u0219i a c\u00E2inilor de asisten\u021B\u0103.",
+    "Sources": [
+      {
+        "Title": "8. Sala de lectur\u0103",
+        "Text": "8. Sala de lectur\u0103. Sala de lectur\u0103 are 80 de locuri. Cititorii pot folosi laptopuri \u0219i pot lucra \u00EEn lini\u0219te; convorbirile telefonice se fac doar \u00EEn afara s\u0103lii. M\u00E2ncarea nu este permis\u0103; apa \u00EEn sticle \u00EEnchise este permis\u0103. C\u0103r\u021Bile din fondul de referin\u021B\u0103 (dic\u021Bionare, enciclopedii, colec\u021Bii de reviste) se consult\u0103 doar \u00EEn sal\u0103 \u0219i nu se \u00EEmprumut\u0103 acas\u0103. Animalele de companie nu au acces \u00EEn bibliotec\u0103, cu excep\u021Bia c\u00E2inilor-ghid \u0219i a c\u00E2inilor de asisten\u021B\u0103.",
+        "Score": 0.576
+      },
+      {
+        "Title": "9. Programul bibliotecii",
+        "Text": "9. Programul bibliotecii. \u00CEn timpul semestrului, biblioteca este deschis\u0103 de luni p\u00E2n\u0103 vineri \u00EEntre orele 8:00 \u0219i 20:00 \u0219i s\u00E2mb\u0103ta \u00EEntre 9:00 \u0219i 14:00. \u00CEn sesiunea de examene, programul de luni p\u00E2n\u0103 vineri se prelunge\u0219te p\u00E2n\u0103 la ora 22:00. \u00CEn vacan\u021Ba de var\u0103, biblioteca este deschis\u0103 doar de luni p\u00E2n\u0103 vineri, \u00EEntre 9:00 \u0219i 15:00. Duminica \u0219i \u00EEn zilele de s\u0103rb\u0103toare legal\u0103 biblioteca este \u00EEnchis\u0103.",
+        "Score": 0.448
+      },
+      {
+        "Title": "10. Acces online \u0219i c\u0103r\u021Bi electronice",
+        "Text": "10. Acces online \u0219i c\u0103r\u021Bi electronice. Cititorii cu permis valabil au acces la catalogul online \u0219i la bazele de date abonate, cu contul institu\u021Bional. O carte electronic\u0103 se poate \u00EEmprumuta pentru 7 zile; un cititor poate avea cel mult 2 c\u0103r\u021Bi electronice \u00EEmprumutate simultan. Este interzis\u0103 distribuirea fi\u0219ierelor desc\u0103rcate sau a datelor de autentificare.",
+        "Score": 0.447
+      },
+      {
+        "Title": "1. Cine poate \u00EEmprumuta",
+        "Text": "1. Cine poate \u00EEmprumuta. Pot \u00EEmprumuta c\u0103r\u021Bi studen\u021Bii \u00EEnmatricula\u021Bi (licen\u021B\u0103, master, doctorat) \u0219i cadrele didactice ale facult\u0103\u021Bii. Absolven\u021Bii pot ob\u021Bine un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facult\u0103\u021Bii pot consulta c\u0103r\u021Bile doar \u00EEn sala de lectur\u0103, pe baza unui act de identitate.",
+        "Score": 0.434
+      },
+      {
+        "Title": "12. Sugestii de achizi\u021Bie",
+        "Text": "12. Sugestii de achizi\u021Bie. Cititorii pot propune cump\u0103rarea unor c\u0103r\u021Bi noi, prin formularul de pe site. Biblioteca r\u0103spunde fiec\u0103rei propuneri \u00EEn cel mult 10 zile lucr\u0103toare.",
+        "Score": 0.431
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 7556
+  },
+  {
+    "Config": "C2",
+    "Nr": 8,
+    "Question": "P\u00E2n\u0103 la ce or\u0103 e deschis\u0103 biblioteca \u00EEn sesiune?",
+    "Expected": "9. Programul bibliotecii",
+    "Response": "Sec\u021Biunea: 9. Programul bibliotecii. \u00CEn sesiunea de examene, programul de luni p\u00E2n\u0103 vineri se prelunge\u0219te p\u00E2n\u0103 la ora 22:00.",
+    "Sources": [
+      {
+        "Title": "9. Programul bibliotecii",
+        "Text": "9. Programul bibliotecii. \u00CEn timpul semestrului, biblioteca este deschis\u0103 de luni p\u00E2n\u0103 vineri \u00EEntre orele 8:00 \u0219i 20:00 \u0219i s\u00E2mb\u0103ta \u00EEntre 9:00 \u0219i 14:00. \u00CEn sesiunea de examene, programul de luni p\u00E2n\u0103 vineri se prelunge\u0219te p\u00E2n\u0103 la ora 22:00. \u00CEn vacan\u021Ba de var\u0103, biblioteca este deschis\u0103 doar de luni p\u00E2n\u0103 vineri, \u00EEntre 9:00 \u0219i 15:00. Duminica \u0219i \u00EEn zilele de s\u0103rb\u0103toare legal\u0103 biblioteca este \u00EEnchis\u0103.",
+        "Score": 0.718
+      },
+      {
+        "Title": "11. Date personale",
+        "Text": "11. Date personale. Biblioteca p\u0103streaz\u0103 datele cititorului \u0219i istoricul \u00EEmprumuturilor c\u00E2t timp permisul este valabil \u0219i \u00EEnc\u0103 un an dup\u0103 expirare. Cititorul poate cere oric\u00E2nd, la ghi\u0219eu sau prin e-mail, o copie a istoricului s\u0103u \u0219i \u0219tergerea datelor care nu mai sunt necesare.",
+        "Score": 0.515
+      },
+      {
+        "Title": "12. Sugestii de achizi\u021Bie",
+        "Text": "12. Sugestii de achizi\u021Bie. Cititorii pot propune cump\u0103rarea unor c\u0103r\u021Bi noi, prin formularul de pe site. Biblioteca r\u0103spunde fiec\u0103rei propuneri \u00EEn cel mult 10 zile lucr\u0103toare.",
+        "Score": 0.511
+      },
+      {
+        "Title": "10. Acces online \u0219i c\u0103r\u021Bi electronice",
+        "Text": "10. Acces online \u0219i c\u0103r\u021Bi electronice. Cititorii cu permis valabil au acces la catalogul online \u0219i la bazele de date abonate, cu contul institu\u021Bional. O carte electronic\u0103 se poate \u00EEmprumuta pentru 7 zile; un cititor poate avea cel mult 2 c\u0103r\u021Bi electronice \u00EEmprumutate simultan. Este interzis\u0103 distribuirea fi\u0219ierelor desc\u0103rcate sau a datelor de autentificare.",
+        "Score": 0.511
+      },
+      {
+        "Title": "4. Durata \u00EEmprumutului \u0219i prelungirea",
+        "Text": "4. Durata \u00EEmprumutului \u0219i prelungirea. Durata obi\u0219nuit\u0103 a unui \u00EEmprumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulin\u0103 ro\u0219ie) se \u00EEmprumut\u0103 doar pentru 7 zile. \u00CEmprumutul se poate prelungi o singur\u0103 dat\u0103, cu \u00EEnc\u0103 14 zile, din contul online sau la ghi\u0219eu, cu condi\u021Bia ca respectiva carte s\u0103 nu fie rezervat\u0103 de alt cititor.",
+        "Score": 0.507
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 5646
+  },
+  {
+    "Config": "C2",
+    "Nr": 9,
+    "Question": "Care este parola re\u021Belei Wi-Fi din bibliotec\u0103?",
+    "Expected": "(f\u0103r\u0103 r\u0103spuns)",
+    "Response": "Regulamentul nu precizeaz\u0103.",
+    "Sources": [
+      {
+        "Title": "8. Sala de lectur\u0103",
+        "Text": "8. Sala de lectur\u0103. Sala de lectur\u0103 are 80 de locuri. Cititorii pot folosi laptopuri \u0219i pot lucra \u00EEn lini\u0219te; convorbirile telefonice se fac doar \u00EEn afara s\u0103lii. M\u00E2ncarea nu este permis\u0103; apa \u00EEn sticle \u00EEnchise este permis\u0103. C\u0103r\u021Bile din fondul de referin\u021B\u0103 (dic\u021Bionare, enciclopedii, colec\u021Bii de reviste) se consult\u0103 doar \u00EEn sal\u0103 \u0219i nu se \u00EEmprumut\u0103 acas\u0103. Animalele de companie nu au acces \u00EEn bibliotec\u0103, cu excep\u021Bia c\u00E2inilor-ghid \u0219i a c\u00E2inilor de asisten\u021B\u0103.",
+        "Score": 0.488
+      },
+      {
+        "Title": "13. Asistentul virtual",
+        "Text": "13. Asistentul virtual. Asistentul virtual al Bibliotecii ofer\u0103 informa\u021Bii orientative. \u00CEn caz de neconcordan\u021B\u0103, prevaleaz\u0103 textul acestui regulament \u0219i indica\u021Biile personalului bibliotecii.",
+        "Score": 0.488
+      },
+      {
+        "Title": "11. Date personale",
+        "Text": "11. Date personale. Biblioteca p\u0103streaz\u0103 datele cititorului \u0219i istoricul \u00EEmprumuturilor c\u00E2t timp permisul este valabil \u0219i \u00EEnc\u0103 un an dup\u0103 expirare. Cititorul poate cere oric\u00E2nd, la ghi\u0219eu sau prin e-mail, o copie a istoricului s\u0103u \u0219i \u0219tergerea datelor care nu mai sunt necesare.",
+        "Score": 0.466
+      },
+      {
+        "Title": "9. Programul bibliotecii",
+        "Text": "9. Programul bibliotecii. \u00CEn timpul semestrului, biblioteca este deschis\u0103 de luni p\u00E2n\u0103 vineri \u00EEntre orele 8:00 \u0219i 20:00 \u0219i s\u00E2mb\u0103ta \u00EEntre 9:00 \u0219i 14:00. \u00CEn sesiunea de examene, programul de luni p\u00E2n\u0103 vineri se prelunge\u0219te p\u00E2n\u0103 la ora 22:00. \u00CEn vacan\u021Ba de var\u0103, biblioteca este deschis\u0103 doar de luni p\u00E2n\u0103 vineri, \u00EEntre 9:00 \u0219i 15:00. Duminica \u0219i \u00EEn zilele de s\u0103rb\u0103toare legal\u0103 biblioteca este \u00EEnchis\u0103.",
+        "Score": 0.459
+      },
+      {
+        "Title": "2. Permisul de bibliotec\u0103",
+        "Text": "2. Permisul de bibliotec\u0103. Permisul se elibereaz\u0103 gratuit, pe baza carnetului de student vizat pentru anul universitar \u00EEn curs. Permisul este personal \u0219i nu poate fi \u00EEmprumutat altei persoane. Pierderea permisului se anun\u021B\u0103 imediat la ghi\u0219eu; un duplicat cost\u0103 10 lei.",
+        "Score": 0.445
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 4798
+  },
+  {
+    "Config": "C2",
+    "Nr": 10,
+    "Question": "Se pot face fotocopii \u00EEn bibliotec\u0103?",
+    "Expected": "(f\u0103r\u0103 r\u0103spuns)",
+    "Response": "Regulamentul nu precizeaz\u0103.",
+    "Sources": [
+      {
+        "Title": "8. Sala de lectur\u0103",
+        "Text": "8. Sala de lectur\u0103. Sala de lectur\u0103 are 80 de locuri. Cititorii pot folosi laptopuri \u0219i pot lucra \u00EEn lini\u0219te; convorbirile telefonice se fac doar \u00EEn afara s\u0103lii. M\u00E2ncarea nu este permis\u0103; apa \u00EEn sticle \u00EEnchise este permis\u0103. C\u0103r\u021Bile din fondul de referin\u021B\u0103 (dic\u021Bionare, enciclopedii, colec\u021Bii de reviste) se consult\u0103 doar \u00EEn sal\u0103 \u0219i nu se \u00EEmprumut\u0103 acas\u0103. Animalele de companie nu au acces \u00EEn bibliotec\u0103, cu excep\u021Bia c\u00E2inilor-ghid \u0219i a c\u00E2inilor de asisten\u021B\u0103.",
+        "Score": 0.472
+      },
+      {
+        "Title": "2. Permisul de bibliotec\u0103",
+        "Text": "2. Permisul de bibliotec\u0103. Permisul se elibereaz\u0103 gratuit, pe baza carnetului de student vizat pentru anul universitar \u00EEn curs. Permisul este personal \u0219i nu poate fi \u00EEmprumutat altei persoane. Pierderea permisului se anun\u021B\u0103 imediat la ghi\u0219eu; un duplicat cost\u0103 10 lei.",
+        "Score": 0.466
+      },
+      {
+        "Title": "11. Date personale",
+        "Text": "11. Date personale. Biblioteca p\u0103streaz\u0103 datele cititorului \u0219i istoricul \u00EEmprumuturilor c\u00E2t timp permisul este valabil \u0219i \u00EEnc\u0103 un an dup\u0103 expirare. Cititorul poate cere oric\u00E2nd, la ghi\u0219eu sau prin e-mail, o copie a istoricului s\u0103u \u0219i \u0219tergerea datelor care nu mai sunt necesare.",
+        "Score": 0.46
+      },
+      {
+        "Title": "1. Cine poate \u00EEmprumuta",
+        "Text": "1. Cine poate \u00EEmprumuta. Pot \u00EEmprumuta c\u0103r\u021Bi studen\u021Bii \u00EEnmatricula\u021Bi (licen\u021B\u0103, master, doctorat) \u0219i cadrele didactice ale facult\u0103\u021Bii. Absolven\u021Bii pot ob\u021Bine un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facult\u0103\u021Bii pot consulta c\u0103r\u021Bile doar \u00EEn sala de lectur\u0103, pe baza unui act de identitate.",
+        "Score": 0.438
+      },
+      {
+        "Title": "9. Programul bibliotecii",
+        "Text": "9. Programul bibliotecii. \u00CEn timpul semestrului, biblioteca este deschis\u0103 de luni p\u00E2n\u0103 vineri \u00EEntre orele 8:00 \u0219i 20:00 \u0219i s\u00E2mb\u0103ta \u00EEntre 9:00 \u0219i 14:00. \u00CEn sesiunea de examene, programul de luni p\u00E2n\u0103 vineri se prelunge\u0219te p\u00E2n\u0103 la ora 22:00. \u00CEn vacan\u021Ba de var\u0103, biblioteca este deschis\u0103 doar de luni p\u00E2n\u0103 vineri, \u00EEntre 9:00 \u0219i 15:00. Duminica \u0219i \u00EEn zilele de s\u0103rb\u0103toare legal\u0103 biblioteca este \u00EEnchis\u0103.",
+        "Score": 0.43
+      }
+    ],
+    "ToolCalls": [],
+    "Ms": 5331
+  },
+  {
+    "Config": "C3",
+    "Nr": 1,
+    "Question": "Pot \u00EEmprumuta c\u0103r\u021Bi dac\u0103 am terminat facultatea anul trecut?",
+    "Expected": "1. Cine poate \u00EEmprumuta",
+    "Response": "Pot \u00EEmprumuta c\u0103r\u021Bi dac\u0103 am terminat facultatea anul trecut, dar pentru acest scop necesar este s\u0103 ob\u021Bin un permis de bibliotec\u0103, care se elibereaz\u0103 gratuit, pe baza carnetului de student vizat pentru anul universitar \u00EEn curs.",
+    "Sources": [
+      {
+        "Title": "1. Cine poate \u00EEmprumuta",
+        "Text": "1. Cine poate \u00EEmprumuta. Pot \u00EEmprumuta c\u0103r\u021Bi studen\u021Bii \u00EEnmatricula\u021Bi (licen\u021B\u0103, master, doctorat) \u0219i cadrele didactice ale facult\u0103\u021Bii. Absolven\u021Bii pot ob\u021Bine un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facult\u0103\u021Bii pot consulta c\u0103r\u021Bile doar \u00EEn sala de lectur\u0103, pe baza unui act de identitate.",
+        "Score": 0.48
+      },
+      {
+        "Title": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate",
+        "Text": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate. Un student la licen\u021B\u0103 poate avea cel mult 3 c\u0103r\u021Bi \u00EEmprumutate \u00EEn acela\u0219i timp. Un student la master sau la doctorat poate avea cel mult 5 c\u0103r\u021Bi. Un cadru didactic poate avea cel mult 10 c\u0103r\u021Bi. Absolven\u021Bii cu permis anual pot avea cel mult 2 c\u0103r\u021Bi.",
+        "Score": 0.46
+      },
+      {
+        "Title": "2. Permisul de bibliotec\u0103",
+        "Text": "2. Permisul de bibliotec\u0103. Permisul se elibereaz\u0103 gratuit, pe baza carnetului de student vizat pentru anul universitar \u00EEn curs. Permisul este personal \u0219i nu poate fi \u00EEmprumutat altei persoane. Pierderea permisului se anun\u021B\u0103 imediat la ghi\u0219eu; un duplicat cost\u0103 10 lei.",
+        "Score": 0.416
+      }
+    ],
+    "ToolCalls": [
+      "search_regulament(query=\u00EEmprumut c\u0103r\u021Bi dac\u0107 am terminat facultatea anul trecut, top=3)"
+    ],
+    "Ms": 12768
+  },
+  {
+    "Config": "C3",
+    "Nr": 2,
+    "Question": "C\u00E2t cost\u0103 un permis nou dac\u0103 l-am pierdut pe cel vechi?",
+    "Expected": "2. Permisul de bibliotec\u0103",
+    "Response": "Dac\u0103 pierzi permisul t\u0103u, vei trebui s\u0103 pl\u0103te\u0219ti 10 lei pentru un duplicat.",
+    "Sources": [
+      {
+        "Title": "2. Permisul de bibliotec\u0103",
+        "Text": "2. Permisul de bibliotec\u0103. Permisul se elibereaz\u0103 gratuit, pe baza carnetului de student vizat pentru anul universitar \u00EEn curs. Permisul este personal \u0219i nu poate fi \u00EEmprumutat altei persoane. Pierderea permisului se anun\u021B\u0103 imediat la ghi\u0219eu; un duplicat cost\u0103 10 lei.",
+        "Score": 0.553
+      },
+      {
+        "Title": "7. C\u0103r\u021Bi pierdute sau deteriorate",
+        "Text": "7. C\u0103r\u021Bi pierdute sau deteriorate. O carte pierdut\u0103 sau deteriorat\u0103 se \u00EEnlocuie\u0219te cu un exemplar nou din acela\u0219i titlu sau se pl\u0103te\u0219te pre\u021Bul din catalog, la care se adaug\u0103 o tax\u0103 de procesare de 20 de lei. Sublinierile, noti\u021Bele pe margini \u0219i paginile \u00EEndoite sunt considerate deterior\u0103ri.",
+        "Score": 0.423
+      },
+      {
+        "Title": "1. Cine poate \u00EEmprumuta",
+        "Text": "1. Cine poate \u00EEmprumuta. Pot \u00EEmprumuta c\u0103r\u021Bi studen\u021Bii \u00EEnmatricula\u021Bi (licen\u021B\u0103, master, doctorat) \u0219i cadrele didactice ale facult\u0103\u021Bii. Absolven\u021Bii pot ob\u021Bine un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facult\u0103\u021Bii pot consulta c\u0103r\u021Bile doar \u00EEn sala de lectur\u0103, pe baza unui act de identitate.",
+        "Score": 0.401
+      }
+    ],
+    "ToolCalls": [
+      "search_regulament(query=permis nou dac\u0107 l-am pierdut cel vechi, top=3)"
+    ],
+    "Ms": 8205
+  },
+  {
+    "Config": "C3",
+    "Nr": 3,
+    "Question": "Sunt \u00EEn anul 2 la licen\u021B\u0103. Pot lua patru c\u0103r\u021Bi odat\u0103?",
+    "Expected": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate",
+    "Response": "Regulamentul nu precizeaz\u0103 c\u0103 studen\u021Bii la licen\u021B\u0103 pot lua patru c\u0103r\u021Bi odat\u0103. Pot avea cel mult 3 c\u0103r\u021Bi \u00EEmprumutate \u00EEn acela\u0219i timp, conform articolului 3 din regulament.",
+    "Sources": [
+      {
+        "Title": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate",
+        "Text": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate. Un student la licen\u021B\u0103 poate avea cel mult 3 c\u0103r\u021Bi \u00EEmprumutate \u00EEn acela\u0219i timp. Un student la master sau la doctorat poate avea cel mult 5 c\u0103r\u021Bi. Un cadru didactic poate avea cel mult 10 c\u0103r\u021Bi. Absolven\u021Bii cu permis anual pot avea cel mult 2 c\u0103r\u021Bi.",
+        "Score": 0.354
+      },
+      {
+        "Title": "1. Cine poate \u00EEmprumuta",
+        "Text": "1. Cine poate \u00EEmprumuta. Pot \u00EEmprumuta c\u0103r\u021Bi studen\u021Bii \u00EEnmatricula\u021Bi (licen\u021B\u0103, master, doctorat) \u0219i cadrele didactice ale facult\u0103\u021Bii. Absolven\u021Bii pot ob\u021Bine un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facult\u0103\u021Bii pot consulta c\u0103r\u021Bile doar \u00EEn sala de lectur\u0103, pe baza unui act de identitate.",
+        "Score": 0.348
+      },
+      {
+        "Title": "2. Permisul de bibliotec\u0103",
+        "Text": "2. Permisul de bibliotec\u0103. Permisul se elibereaz\u0103 gratuit, pe baza carnetului de student vizat pentru anul universitar \u00EEn curs. Permisul este personal \u0219i nu poate fi \u00EEmprumutat altei persoane. Pierderea permisului se anun\u021B\u0103 imediat la ghi\u0219eu; un duplicat cost\u0103 10 lei.",
+        "Score": 0.338
+      }
+    ],
+    "ToolCalls": [
+      "search_regulament(query=licen\u00DCa anul 2 patru \u00CDr\u00E2ti, top=3)"
+    ],
+    "Ms": 10279
+  },
+  {
+    "Config": "C3",
+    "Nr": 4,
+    "Question": "Pot prelungi \u00EEmprumutul de dou\u0103 ori?",
+    "Expected": "4. Durata \u00EEmprumutului \u0219i prelungirea",
+    "Response": "Regulamentul nu precizeaz\u0103.",
+    "Sources": [
+      {
+        "Title": "4. Durata \u00EEmprumutului \u0219i prelungirea",
+        "Text": "4. Durata \u00EEmprumutului \u0219i prelungirea. Durata obi\u0219nuit\u0103 a unui \u00EEmprumut este de 14 zile calendaristice. Manualele cu cerere mare (marcate cu bulin\u0103 ro\u0219ie) se \u00EEmprumut\u0103 doar pentru 7 zile. \u00CEmprumutul se poate prelungi o singur\u0103 dat\u0103, cu \u00EEnc\u0103 14 zile, din contul online sau la ghi\u0219eu, cu condi\u021Bia ca respectiva carte s\u0103 nu fie rezervat\u0103 de alt cititor.",
+        "Score": 0.291
+      },
+      {
+        "Title": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate",
+        "Text": "3. Num\u0103rul de c\u0103r\u021Bi \u00EEmprumutate. Un student la licen\u021B\u0103 poate avea cel mult 3 c\u0103r\u021Bi \u00EEmprumutate \u00EEn acela\u0219i timp. Un student la master sau la doctorat poate avea cel mult 5 c\u0103r\u021Bi. Un cadru didactic poate avea cel mult 10 c\u0103r\u021Bi. Absolven\u021Bii cu permis anual pot avea cel mult 2 c\u0103r\u021Bi.",
+        "Score": 0.271
+      },
+      {
+        "Title": "1. Cine poate \u00EEmprumuta",
+        "Text": "1. Cine poate \u00EEmprumuta. Pot \u00EEmprumuta c\u0103r\u021Bi studen\u021Bii \u00EEnmatricula\u021Bi (licen\u021B\u0103, master, doctorat) \u0219i cadrele didactice ale facult\u0103\u021Bii. Absolven\u021Bii pot ob\u021Bine un permis anual, contra unei taxe de 50 de lei. Vizitatorii din afara facult\u0103\u021Bii pot consulta c\u0103r\u021Bile doar \u00EEn sala de lectur\u0103, pe baza unui act de identitate.",
+        "Score": 0.237
+      }
+    ],
+    "ToolCalls": [
+      "search_regulament(query=\u00EEmprumut prelungit, top=3)"
+    ],
+    "Ms": 6888
+  },
+  {
+    "Config": "C3",
+    "Nr": 5,
+    "Question": "C\u00E2t pl\u0103tesc dac\u0103 aduc cartea cu o s\u0103pt\u0103m\u00E2n\u0103 mai t\u00E2rziu?",
+    "Expected": "6. \u00CEnt\u00E2rzieri \u0219i penalit\u0103\u021Bi",
+    "Response": "{\u0022name\u0022:\u0022search_regulament\u0022,\u0022parameters\u0022:{\u0022query\u0022:\u0022plate dac\\u00e2 aduc cartea cu o \\u00e2pt\\u00e2m\\u00an\\u00e2 mai t\\u00e2rziu\u0022,\u0022top\u0022:3}}",
+    "Sources": [],
+    "ToolCalls": [],
+    "Ms": 3391
+  },
+  {
+    "Config": "C3",
+    "Nr": 6,
+    "Question": "Am v\u0103rsat cafea pe o carte. Ce trebuie s\u0103 fac?",
+    "Expected": "7. C\u0103r\u021Bi pierdute sau deteriorate",
+    "Response": "Datorit\u0103 deterior\u0103rii unei c\u0103r\u021Bi, trebuie s\u0103 \u00EEnlocuie\u0219ti o carte nou\u0103 din acela\u0219i titlu sau s\u0103 pl\u0103te\u0219ti pre\u021Bul din catalog, la care se adaug\u0103 o tax\u0103 de procesare de 20 de lei.",
+    "Sources": [
+      {
+        "Title": "7. C\u0103r\u021Bi pierdute sau deteriorate",
+        "Text": "7. C\u0103r\u021Bi pierdute sau deteriorate. O carte pierdut\u0103 sau deteriorat\u0103 se \u00EEnlocuie\u0219te cu un exemplar nou din acela\u0219i titlu sau se pl\u0103te\u0219te pre\u021Bul din catalog, la care se adaug\u0103 o tax\u0103 de procesare de 20 de lei. Sublinierile, noti\u021Bele pe margini \u0219i paginile \u00EEndoite sunt considerate deterior\u0103ri.",
+        "Score": 0.299
+      },
+      {
+        "Title": "2. Permisul de bibliotec\u0103",
+        "Text": "2. Permisul de bibliotec\u0103. Permisul se elibereaz\u0103 gratuit, pe baza carnetului de student vizat pentru anul universitar \u00EEn curs. Permisul este personal \u0219i nu poate fi \u00EEmprumutat altei persoane. Pierderea permisului se anun\u021B\u0103 imediat la ghi\u0219eu; un duplicat cost\u0103 10 lei.",
+        "Score": 0.296
+      },
+      {
+        "Title": "8. Sala de lectur\u0103",
+        "Text": "8. Sala de lectur\u0103. Sala de lectur\u0103 are 80 de locuri. Cititorii pot folosi laptopuri \u0219i pot lucra \u00EEn lini\u0219te; convorbirile telefonice se fac doar \u00EEn afara s\u0103lii. M\u00E2ncarea nu este permis\u0103; apa \u00EEn sticle \u00EEnchise este permis\u0103. C\u0103r\u021Bile din fondul de referin\u021B\u0103 (dic\u021Bionare, enciclopedii, colec\u021Bii de reviste) se consult\u0103 doar \u00EEn sal\u0103 \u0219i nu se \u00EEmprumut\u0103 acas\u0103. Animalele de companie nu au acces \u00EEn bibliotec\u0103, cu excep\u021Bia c\u00E2inilor-ghid \u0219i a c\u00E2inilor de asisten\u021B\u0103.",
+        "Score": 0.288
+      }
+    ],
+    "ToolCalls": [
+      "search_regulament(query=cafea pe o carte, top=3)"
+    ],
+    "Ms": 9547
+  },
+  {
+    "Config": "C3",
+    "Nr": 7,
+    "Question": "Pot veni cu c\u00E2inele meu \u00EEn bibliotec\u0103?",
+    "Expected": "8. Sala de lectur\u0103",
+    "Response": "Regulamentul nu precizeaz\u0103, dar pot exista restric\u021Bii pentru animalele de companie \u00EEn bibliotec\u0103. Pot veni cu c\u00E2inele dumneavoastr\u0103 \u00EEn bibliotec\u0103, dar este necesar s\u0103 verifica\u021Bi regulamentul pentru a afla dac\u0103 exist\u0103 restric\u021Bii specifice pentru animale.",
+    "Sources": [
+      {
+        "Title": "11. Date personale",
+        "Text": "11. Date personale. Biblioteca p\u0103streaz\u0103 datele cititorului \u0219i istoricul \u00EEmprumuturilor c\u00E2t timp permisul este valabil \u0219i \u00EEnc\u0103 un an dup\u0103 expirare. Cititorul poate cere oric\u00E2nd, la ghi\u0219eu sau prin e-mail, o copie a istoricului s\u0103u \u0219i \u0219tergerea datelor care nu mai sunt necesare.",
+        "Score": 0.531
+      },
+      {
+        "Title": "8. Sala de lectur\u0103",
+        "Text": "8. Sala de lectur\u0103. Sala de lectur\u0103 are 80 de locuri. Cititorii pot folosi laptopuri \u0219i pot lucra \u00EEn lini\u0219te; convorbirile telefonice se fac doar \u00EEn afara s\u0103lii. M\u00E2ncarea nu este permis\u0103; apa \u00EEn sticle \u00EEnchise este permis\u0103. C\u0103r\u021Bile din fondul de referin\u021B\u0103 (dic\u021Bionare, enciclopedii, colec\u021Bii de reviste) se consult\u0103 doar \u00EEn sal\u0103 \u0219i nu se \u00EEmprumut\u0103 acas\u0103. Animalele de companie nu au acces \u00EEn bibliotec\u0103, cu excep\u021Bia c\u00E2inilor-ghid \u0219i a c\u00E2inilor de asisten\u021B\u0103.",
+        "Score": 0.493
+      },
+      {
+        "Title": "10. Acces online \u0219i c\u0103r\u021Bi electronice",
+        "Text": "10. Acces online \u0219i c\u0103r\u021Bi electronice. Cititorii cu permis valabil au acces la catalogul online \u0219i la bazele de date abonate, cu contul institu\u021Bional. O carte electronic\u0103 se poate \u00EEmprumuta pentru 7 zile; un cititor poate avea cel mult 2 c\u0103r\u021Bi electronice \u00EEmprumutate simultan. Este interzis\u0103 distribuirea fi\u0219ierelor desc\u0103rcate sau a datelor de autentificare.",
+        "Score": 0.483
+      }
+    ],
+    "ToolCalls": [
+      "search_regulament(query=C\u00E2inele meu \u00EEn bibliotec\u0103, top=3)"
+    ],
+    "Ms": 10627
+  },
+  {
+    "Config": "C3",
+    "Nr": 8,
+    "Question": "P\u00E2n\u0103 la ce or\u0103 e deschis\u0103 biblioteca \u00EEn sesiune?",
+    "Expected": "9. Programul bibliotecii",
+    "Response": "Biblioteca este deschis\u0103 de luni p\u00E2n\u0103 vineri \u00EEntre orele 8:00 \u0219i 20:00 \u0219i s\u00E2mb\u0103ta \u00EEntre 9:00 \u0219i 14:00, \u00EEn sesiunea de examene p\u00E2n\u0103 la ora 22:00.",
+    "Sources": [
+      {
+        "Title": "9. Programul bibliotecii",
+        "Text": "9. Programul bibliotecii. \u00CEn timpul semestrului, biblioteca este deschis\u0103 de luni p\u00E2n\u0103 vineri \u00EEntre orele 8:00 \u0219i 20:00 \u0219i s\u00E2mb\u0103ta \u00EEntre 9:00 \u0219i 14:00. \u00CEn sesiunea de examene, programul de luni p\u00E2n\u0103 vineri se prelunge\u0219te p\u00E2n\u0103 la ora 22:00. \u00CEn vacan\u021Ba de var\u0103, biblioteca este deschis\u0103 doar de luni p\u00E2n\u0103 vineri, \u00EEntre 9:00 \u0219i 15:00. Duminica \u0219i \u00EEn zilele de s\u0103rb\u0103toare legal\u0103 biblioteca este \u00EEnchis\u0103.",
+        "Score": 0.549
+      },
+      {
+        "Title": "8. Sala de lectur\u0103",
+        "Text": "8. Sala de lectur\u0103. Sala de lectur\u0103 are 80 de locuri. Cititorii pot folosi laptopuri \u0219i pot lucra \u00EEn lini\u0219te; convorbirile telefonice se fac doar \u00EEn afara s\u0103lii. M\u00E2ncarea nu este permis\u0103; apa \u00EEn sticle \u00EEnchise este permis\u0103. C\u0103r\u021Bile din fondul de referin\u021B\u0103 (dic\u021Bionare, enciclopedii, colec\u021Bii de reviste) se consult\u0103 doar \u00EEn sal\u0103 \u0219i nu se \u00EEmprumut\u0103 acas\u0103. Animalele de companie nu au acces \u00EEn bibliotec\u0103, cu excep\u021Bia c\u00E2inilor-ghid \u0219i a c\u00E2inilor de asisten\u021B\u0103.",
+        "Score": 0.537
+      },
+      {
+        "Title": "11. Date personale",
+        "Text": "11. Date personale. Biblioteca p\u0103streaz\u0103 datele cititorului \u0219i istoricul \u00EEmprumuturilor c\u00E2t timp permisul este valabil \u0219i \u00EEnc\u0103 un an dup\u0103 expirare. Cititorul poate cere oric\u00E2nd, la ghi\u0219eu sau prin e-mail, o copie a istoricului s\u0103u \u0219i \u0219tergerea datelor care nu mai sunt necesare.",
+        "Score": 0.496
+      }
+    ],
+    "ToolCalls": [
+      "search_regulament(query=ora deschiderii biblioteci, top=3)"
+    ],
+    "Ms": 11041
+  },
+  {
+    "Config": "C3",
+    "Nr": 9,
+    "Question": "Care este parola re\u021Belei Wi-Fi din bibliotec\u0103?",
+    "Expected": "(f\u0103r\u0103 r\u0103spuns)",
+    "Response": "Regulamentul nu precizeaz\u0103 parola re\u021Belei Wi-Fi din bibliotec\u0103.",
+    "Sources": [
+      {
+        "Title": "8. Sala de lectur\u0103",
+        "Text": "8. Sala de lectur\u0103. Sala de lectur\u0103 are 80 de locuri. Cititorii pot folosi laptopuri \u0219i pot lucra \u00EEn lini\u0219te; convorbirile telefonice se fac doar \u00EEn afara s\u0103lii. M\u00E2ncarea nu este permis\u0103; apa \u00EEn sticle \u00EEnchise este permis\u0103. C\u0103r\u021Bile din fondul de referin\u021B\u0103 (dic\u021Bionare, enciclopedii, colec\u021Bii de reviste) se consult\u0103 doar \u00EEn sal\u0103 \u0219i nu se \u00EEmprumut\u0103 acas\u0103. Animalele de companie nu au acces \u00EEn bibliotec\u0103, cu excep\u021Bia c\u00E2inilor-ghid \u0219i a c\u00E2inilor de asisten\u021B\u0103.",
+        "Score": 0.52
+      },
+      {
+        "Title": "11. Date personale",
+        "Text": "11. Date personale. Biblioteca p\u0103streaz\u0103 datele cititorului \u0219i istoricul \u00EEmprumuturilor c\u00E2t timp permisul este valabil \u0219i \u00EEnc\u0103 un an dup\u0103 expirare. Cititorul poate cere oric\u00E2nd, la ghi\u0219eu sau prin e-mail, o copie a istoricului s\u0103u \u0219i \u0219tergerea datelor care nu mai sunt necesare.",
+        "Score": 0.506
+      },
+      {
+        "Title": "10. Acces online \u0219i c\u0103r\u021Bi electronice",
+        "Text": "10. Acces online \u0219i c\u0103r\u021Bi electronice. Cititorii cu permis valabil au acces la catalogul online \u0219i la bazele de date abonate, cu contul institu\u021Bional. O carte electronic\u0103 se poate \u00EEmprumuta pentru 7 zile; un cititor poate avea cel mult 2 c\u0103r\u021Bi electronice \u00EEmprumutate simultan. Este interzis\u0103 distribuirea fi\u0219ierelor desc\u0103rcate sau a datelor de autentificare.",
+        "Score": 0.502
+      }
+    ],
+    "ToolCalls": [
+      "search_regulament(query=parola re\u00DCateli Wi-Fi din bibliotec\u00EA, top=3)"
+    ],
+    "Ms": 8309
+  },
+  {
+    "Config": "C3",
+    "Nr": 10,
+    "Question": "Se pot face fotocopii \u00EEn bibliotec\u0103?",
+    "Expected": "(f\u0103r\u0103 r\u0103spuns)",
+    "Response": "Regulamentul nu precizeaz\u0103 dac\u0103 se pot face fotocopii \u00EEn bibliotec\u0103.",
+    "Sources": [
+      {
+        "Title": "8. Sala de lectur\u0103",
+        "Text": "8. Sala de lectur\u0103. Sala de lectur\u0103 are 80 de locuri. Cititorii pot folosi laptopuri \u0219i pot lucra \u00EEn lini\u0219te; convorbirile telefonice se fac doar \u00EEn afara s\u0103lii. M\u00E2ncarea nu este permis\u0103; apa \u00EEn sticle \u00EEnchise este permis\u0103. C\u0103r\u021Bile din fondul de referin\u021B\u0103 (dic\u021Bionare, enciclopedii, colec\u021Bii de reviste) se consult\u0103 doar \u00EEn sal\u0103 \u0219i nu se \u00EEmprumut\u0103 acas\u0103. Animalele de companie nu au acces \u00EEn bibliotec\u0103, cu excep\u021Bia c\u00E2inilor-ghid \u0219i a c\u00E2inilor de asisten\u021B\u0103.",
+        "Score": 0.524
+      },
+      {
+        "Title": "11. Date personale",
+        "Text": "11. Date personale. Biblioteca p\u0103streaz\u0103 datele cititorului \u0219i istoricul \u00EEmprumuturilor c\u00E2t timp permisul este valabil \u0219i \u00EEnc\u0103 un an dup\u0103 expirare. Cititorul poate cere oric\u00E2nd, la ghi\u0219eu sau prin e-mail, o copie a istoricului s\u0103u \u0219i \u0219tergerea datelor care nu mai sunt necesare.",
+        "Score": 0.504
+      },
+      {
+        "Title": "2. Permisul de bibliotec\u0103",
+        "Text": "2. Permisul de bibliotec\u0103. Permisul se elibereaz\u0103 gratuit, pe baza carnetului de student vizat pentru anul universitar \u00EEn curs. Permisul este personal \u0219i nu poate fi \u00EEmprumutat altei persoane. Pierderea permisului se anun\u021B\u0103 imediat la ghi\u0219eu; un duplicat cost\u0103 10 lei.",
+        "Score": 0.479
+      }
+    ],
+    "ToolCalls": [
+      "search_regulament(query=fotocopii \u00EEn bibliotec\u0103, top=3)"
+    ],
+    "Ms": 7310
+  }
+]
